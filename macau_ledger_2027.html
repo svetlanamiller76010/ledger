@@ -1,0 +1,2407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no, email=no, address=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="365记账">
+<meta name="theme-color" content="#0d6e52" id="metaThemeColor">
+<title>澳门六合彩 · 365期盈亏记账本（单机版）</title>
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22%E6%BE%B3%E9%97%A8%E5%85%AD%E5%90%88%E5%BD%A9365%E6%9C%9F%E7%9B%88%E4%BA%8F%E8%AE%B0%E8%B4%A6%E6%9C%AC%22%2C%22short_name%22%3A%22365%E8%AE%B0%E8%B4%A6%22%2C%22description%22%3A%222027%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4%E6%BE%B3%E9%97%A8%E5%85%AD%E5%90%88%E5%BD%A9%E5%8D%95%E6%9C%BA%E7%89%88%E6%8A%95%E6%B3%A8%E7%9B%88%E4%BA%8F%E8%AE%B0%E8%B4%A6%E5%B0%8F%E7%A8%8B%E5%BA%8F%EF%BC%8C%E6%94%AF%E6%8C%81%E7%AC%AC1%E8%87%B3365%E6%9C%9F%E9%80%90%E6%9C%9F%E8%AE%B0%E5%BD%95%E3%80%81%E5%A4%9A%E7%AC%94%E6%8B%86%E5%88%86%E3%80%81%E5%92%8C%E5%B1%80%E5%A4%84%E7%90%86%E3%80%81%E8%B5%84%E9%87%91%E6%9B%B2%E7%BA%BF%E3%80%81%E5%91%A8%E6%80%BB%E7%BB%93%E3%80%81%E6%9C%88%E6%80%BB%E7%BB%93%E3%80%81%E6%9C%88%E5%8E%86%E7%83%AD%E5%8A%9B%E5%9B%BE%E3%80%81CSV/JSON%E5%A4%87%E4%BB%BD%E3%80%82%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23f2f5f3%22%2C%22theme_color%22%3A%22%230d6e52%22%7D">
+<style>
+:root {
+  --bg: #f2f5f3;
+  --surface: #ffffff;
+  --surface-alt: #f7faf8;
+  --text: #15221d;
+  --text-sub: #60726b;
+  --text-muted: #8a9b94;
+  --border: #d9e3de;
+  --border-strong: #b9cac2;
+  --primary: #0d6e52;
+  --primary-dark: #09523d;
+  --primary-soft: #e6f4ee;
+  --gold: #c69128;
+  --gold-soft: #fdf4e0;
+  --tie: #5c6b73;
+  --tie-soft: #edf1f3;
+  --info: #2563eb;
+  --info-soft: #eaf1fe;
+  --danger: #d93838;
+  /* Default Chinese finance palette: Red = Profit, Green = Loss */
+  --win: #d93838;
+  --win-soft: #fdecec;
+  --loss: #14945a;
+  --loss-soft: #e7f7ef;
+  --ball-r: #e03e3e;
+  --ball-b: #2573e8;
+  --ball-g: #18a058;
+  --shadow: 0 2px 10px rgba(13, 52, 38, 0.06);
+  --shadow-lg: 0 10px 30px rgba(13, 52, 38, 0.16);
+  --radius: 13px;
+  --radius-sm: 9px;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --hdr-h: 54px;
+  --nav-h: 62px;
+}
+
+/* International P&L palette: Green = Profit, Red = Loss */
+body.pnl-intl {
+  --win: #14945a;
+  --win-soft: #e7f7ef;
+  --loss: #d93838;
+  --loss-soft: #fdecec;
+}
+
+body.theme-gold {
+  --bg: #150f0b;
+  --surface: #221913;
+  --surface-alt: #2b2018;
+  --text: #f8ecd5;
+  --text-sub: #c2aa8b;
+  --text-muted: #8c7559;
+  --border: #433225;
+  --border-strong: #674d35;
+  --primary: #daa13a;
+  --primary-dark: #b67f1e;
+  --primary-soft: #3a2a14;
+  --gold: #f1c45c;
+  --gold-soft: #3d2c12;
+  --tie: #9fb0b8;
+  --tie-soft: #2e3437;
+  --info: #60a5fa;
+  --info-soft: #1b2a42;
+  --danger: #f25c5c;
+  --win: #f25c5c;
+  --win-soft: #432020;
+  --loss: #34c280;
+  --loss-soft: #163727;
+  --shadow: 0 2px 12px rgba(0,0,0,0.35);
+  --shadow-lg: 0 10px 32px rgba(0,0,0,0.58);
+}
+body.theme-gold.pnl-intl {
+  --win: #34c280;
+  --win-soft: #163727;
+  --loss: #f25c5c;
+  --loss-soft: #432020;
+}
+
+body.theme-dark {
+  --bg: #0e1419;
+  --surface: #172027;
+  --surface-alt: #1e2932;
+  --text: #e9eff4;
+  --text-sub: #91a4b2;
+  --text-muted: #627584;
+  --border: #2b3a45;
+  --border-strong: #3e5261;
+  --primary: #24b882;
+  --primary-dark: #199467;
+  --primary-soft: #113329;
+  --gold: #e7b64e;
+  --gold-soft: #362a13;
+  --tie: #9eb0bc;
+  --tie-soft: #26333d;
+  --info: #5ca2ff;
+  --info-soft: #192d47;
+  --danger: #f16161;
+  --win: #f16161;
+  --win-soft: #3b1f22;
+  --loss: #2bc27f;
+  --loss-soft: #143628;
+  --shadow: 0 2px 12px rgba(0,0,0,0.38);
+  --shadow-lg: 0 10px 32px rgba(0,0,0,0.58);
+}
+body.theme-dark.pnl-intl {
+  --win: #2bc27f;
+  --win-soft: #143628;
+  --loss: #f16161;
+  --loss-soft: #3b1f22;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 14px; line-height: 1.4;
+  min-height: 100vh; min-height: 100dvh;
+  overscroll-behavior-y: none;
+}
+button, input, select, textarea { font-family: inherit; touch-action: manipulation; }
+button { cursor: pointer; border: none; background: none; color: inherit; }
+/* Strict >= 16px on ALL form controls to eliminate iOS Safari auto-zoom */
+input, select, textarea {
+  font-size: 16px; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--primary); }
+
+/* Header */
+.app-hdr {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  padding-top: var(--safe-t);
+  height: calc(var(--hdr-h) + var(--safe-t));
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding-left: 12px; padding-right: 12px; gap: 6px;
+}
+.hdr-pill {
+  font-size: 11.5px; font-weight: 700; padding: 5px 8px; border-radius: 999px;
+  background: var(--gold-soft); color: var(--gold);
+  border: 1px solid rgba(198,145,40,0.42); white-space: nowrap; flex-shrink: 0;
+}
+.hdr-title { text-align: center; flex: 1; min-width: 0; }
+.hdr-title h1 { margin: 0; font-size: 15.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hdr-title .sub { font-size: 10.5px; color: var(--text-sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hdr-actions { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.btn-pnl-toggle {
+  font-size: 11px; font-weight: 700; padding: 5px 7px; border-radius: 7px;
+  background: var(--surface-alt); border: 1px solid var(--border); color: var(--text-sub);
+  white-space: nowrap;
+}
+.btn-add-top {
+  font-size: 12.5px; font-weight: 700; padding: 6px 10px; border-radius: 8px;
+  background: var(--primary); color: #fff; white-space: nowrap;
+}
+.btn-add-top:active { transform: scale(0.96); opacity: 0.9; }
+
+/* Main */
+.app-main {
+  max-width: 680px; margin: 0 auto;
+  padding-top: calc(var(--hdr-h) + var(--safe-t) + 10px);
+  padding-bottom: calc(var(--nav-h) + var(--safe-b) + 22px);
+  padding-left: 10px; padding-right: 10px;
+}
+.tab-panel { display: none; }
+.tab-panel.active { display: block; animation: fadeIn 0.16s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Cards */
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 12px; margin-bottom: 10px;
+  box-shadow: var(--shadow);
+}
+.card-title {
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 13.5px; font-weight: 800; margin-bottom: 9px; gap: 8px;
+}
+.card-title small { font-size: 11px; font-weight: 500; color: var(--text-sub); }
+
+/* Hero KPI Card */
+.hero-card {
+  background: linear-gradient(135deg, #0b5d46 0%, #117b5b 62%, #0e4f3c 100%);
+  color: #fff; border: none; border-radius: 15px; padding: 14px;
+  margin-bottom: 10px; box-shadow: 0 6px 20px rgba(13, 86, 62, 0.22);
+}
+body.theme-gold .hero-card {
+  background: linear-gradient(135deg, #3c2810 0%, #5e3e15 62%, #2c1d0c 100%);
+  border: 1px solid rgba(241,196,92,0.4);
+}
+body.theme-dark .hero-card {
+  background: linear-gradient(135deg, #102a2a 0%, #154038 62%, #0e2226 100%);
+  border: 1px solid rgba(36,184,130,0.3);
+}
+.hero-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.hero-lbl { font-size: 11.5px; opacity: 0.85; font-weight: 600; }
+.hero-num { font-size: 31px; font-weight: 800; letter-spacing: -0.4px; margin: 2px 0; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.hero-sub { font-size: 11.5px; opacity: 0.88; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
+.hero-badge {
+  background: rgba(255,255,255,0.16); padding: 3px 9px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 700; white-space: nowrap;
+}
+.hero-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.18);
+}
+.hero-item .k { font-size: 10.5px; opacity: 0.78; }
+.hero-item .v { font-size: 14.5px; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.prog-track { height: 6px; border-radius: 999px; background: rgba(255,255,255,0.2); overflow: hidden; margin-top: 10px; }
+.prog-fill { height: 100%; background: #f2c96b; border-radius: 999px; transition: width 0.25s; }
+.prog-meta { display: flex; justify-content: space-between; font-size: 10.5px; opacity: 0.85; margin-top: 4px; }
+
+/* Color helpers */
+.c-win { color: var(--win) !important; }
+.c-loss { color: var(--loss) !important; }
+.c-tie { color: var(--tie) !important; }
+.bg-win { background: var(--win-soft); color: var(--win); }
+.bg-loss { background: var(--loss-soft); color: var(--loss); }
+.bg-tie { background: var(--tie-soft); color: var(--tie); }
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* KPI & Stat Grids */
+.kpi-grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; }
+.stat-box {
+  background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: 10px; padding: 9px 10px;
+}
+.stat-box .k { font-size: 11px; color: var(--text-sub); font-weight: 600; }
+.stat-box .v { font-size: 16px; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.stat-box .s { font-size: 10.5px; color: var(--text-muted); margin-top: 1px; }
+
+.dual-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+.mini-sum-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 10px; box-shadow: var(--shadow);
+  cursor: pointer; text-align: left;
+}
+.mini-sum-card:active { transform: scale(0.98); }
+.mini-sum-card .t { font-size: 11.5px; color: var(--text-sub); font-weight: 700; display: flex; justify-content: space-between; }
+.mini-sum-card .v { font-size: 18px; font-weight: 800; margin: 3px 0; font-variant-numeric: tabular-nums; }
+.mini-sum-card .m { font-size: 10.5px; color: var(--text-muted); }
+
+/* Progress Alert Bar */
+.budget-bar { margin-top: 6px; }
+.budget-bar .lbl { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--text-sub); margin-bottom: 4px; font-weight: 600; }
+.bar-bg { height: 8px; border-radius: 999px; background: var(--border); overflow: hidden; }
+.bar-fg { height: 100%; border-radius: 999px; transition: width 0.25s; }
+
+/* Charts */
+.seg-ctrl {
+  display: inline-flex; background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: 8px; padding: 2px; gap: 2px;
+}
+.seg-btn {
+  font-size: 11.5px; font-weight: 700; padding: 4px 8px; border-radius: 6px;
+  color: var(--text-sub); white-space: nowrap;
+}
+.seg-btn.on { background: var(--primary); color: #fff; }
+.chart-box { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.chart-box svg { display: block; width: 100%; height: auto; }
+.chart-empty {
+  text-align: center; padding: 26px 12px; color: var(--text-sub);
+  font-size: 12.5px; background: var(--surface-alt); border-radius: 10px; border: 1px dashed var(--border-strong);
+}
+
+/* Ledger Toolbar (Tab 2) */
+.sticky-tools {
+  position: sticky; top: calc(var(--hdr-h) + var(--safe-t));
+  z-index: 30; background: var(--bg);
+  padding: 6px 0 6px; margin-top: -4px;
+}
+.tool-row { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+.tool-row input[type="text"], .tool-row input[type="number"] {
+  padding: 6px 9px; min-width: 0;
+}
+.chip-scroll {
+  display: flex; gap: 5px; overflow-x: auto; padding-bottom: 3px;
+  white-space: nowrap; -webkit-overflow-scrolling: touch;
+}
+.chip {
+  font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--text-sub);
+  flex-shrink: 0;
+}
+.chip.on { background: var(--primary); color: #fff; border-color: var(--primary); }
+.chip.soft-on { background: var(--primary-soft); color: var(--primary); border-color: var(--primary); }
+
+/* Draw Rows */
+.draw-list { display: flex; flex-direction: column; gap: 6px; }
+.draw-row {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 11px; padding: 9px 10px;
+  display: flex; align-items: center; gap: 8px;
+  cursor: pointer; transition: transform 0.08s, border-color 0.12s;
+  text-align: left; width: 100%;
+}
+.draw-row:active { transform: scale(0.985); }
+.draw-row.is-today { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(198,145,40,0.28); }
+.draw-row.is-win { border-left: 3.5px solid var(--win); }
+.draw-row.is-loss { border-left: 3.5px solid var(--loss); }
+.draw-row.is-tie { border-left: 3.5px solid var(--tie); }
+.draw-row.is-skip { opacity: 0.65; border-left: 3.5px solid var(--border-strong); }
+.dr-no { width: 58px; flex-shrink: 0; }
+.dr-no b { font-size: 13.5px; display: block; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.dr-no small { font-size: 10px; color: var(--text-sub); display: block; margin-top: 1px; }
+.today-dot {
+  display: inline-block; font-size: 9px; padding: 0 4px; border-radius: 4px;
+  background: var(--gold-soft); color: var(--gold); font-weight: 700; margin-left: 2px;
+}
+.dr-mid { flex: 1; min-width: 0; }
+.dr-line1 { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-size: 12px; color: var(--text-sub); }
+.dr-line2 { font-size: 11px; color: var(--text-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tag-pill {
+  font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 5px;
+  background: var(--surface-alt); border: 1px solid var(--border); color: var(--text-sub);
+}
+.tag-pill.win { background: var(--win-soft); color: var(--win); border-color: transparent; }
+.tag-pill.loss { background: var(--loss-soft); color: var(--loss); border-color: transparent; }
+.tag-pill.tie { background: var(--tie-soft); color: var(--tie); border-color: transparent; }
+.sp-mini {
+  display: inline-flex; align-items: center; gap: 2px; font-size: 10px; font-weight: 700;
+  padding: 1px 5px; border-radius: 5px; color: #fff;
+}
+.sp-mini.r { background: var(--ball-r); }
+.sp-mini.b { background: var(--ball-b); }
+.sp-mini.g { background: var(--ball-g); }
+.dr-right { text-align: right; flex-shrink: 0; min-width: 82px; }
+.dr-pnl { font-size: 15px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.dr-cum { font-size: 10px; color: var(--text-muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
+.dr-empty { font-size: 11.5px; color: var(--text-muted); font-weight: 600; }
+
+/* Summary Accordion Cards (Week / Month) */
+.sum-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; margin-bottom: 8px; overflow: hidden; box-shadow: var(--shadow);
+}
+.sum-head {
+  padding: 11px 12px; display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; cursor: pointer; width: 100%; text-align: left;
+}
+.sum-head:active { background: var(--surface-alt); }
+.sum-l b { font-size: 14px; display: block; }
+.sum-l small { font-size: 11px; color: var(--text-sub); display: block; margin-top: 2px; }
+.sum-r { text-align: right; flex-shrink: 0; }
+.sum-r .pnl { font-size: 16.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.sum-r small { font-size: 10.5px; color: var(--text-sub); display: block; font-variant-numeric: tabular-nums; }
+.sum-meta-strip {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+  padding: 7px 12px; background: var(--surface-alt); border-top: 1px solid var(--border);
+  font-size: 11px; text-align: center;
+}
+.sum-meta-strip span { color: var(--text-muted); display: block; font-size: 10px; }
+.sum-meta-strip b { font-variant-numeric: tabular-nums; }
+.sum-body { display: none; padding: 10px 12px; border-top: 1px solid var(--border); background: var(--surface); }
+.sum-card.open .sum-body { display: block; }
+.mini-draw-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 6px 4px; border-bottom: 1px dashed var(--border); font-size: 12px; cursor: pointer;
+}
+.mini-draw-row:last-child { border-bottom: none; }
+.mini-draw-row:active { background: var(--surface-alt); }
+
+/* Monthly Calendar Heatmap */
+.cal-hdr { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 10px; color: var(--text-muted); font-weight: 700; margin-bottom: 4px; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin-bottom: 8px; }
+.cal-cell {
+  border-radius: 6px; padding: 4px 1px; text-align: center;
+  background: var(--surface-alt); border: 1px solid var(--border);
+  min-height: 40px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  font-size: 10px; cursor: pointer;
+}
+.cal-cell.blank { background: transparent; border-color: transparent; cursor: default; }
+.cal-cell .d { font-weight: 700; font-size: 10.5px; color: var(--text-sub); line-height: 1.1; }
+.cal-cell .p { font-size: 9px; font-weight: 800; line-height: 1.1; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.cal-cell.win1 { background: var(--win-soft); border-color: transparent; }
+.cal-cell.win1 .p, .cal-cell.win1 .d { color: var(--win); }
+.cal-cell.win2 { background: var(--win); border-color: var(--win); }
+.cal-cell.win2 .p, .cal-cell.win2 .d { color: #fff; }
+.cal-cell.loss1 { background: var(--loss-soft); border-color: transparent; }
+.cal-cell.loss1 .p, .cal-cell.loss1 .d { color: var(--loss); }
+.cal-cell.loss2 { background: var(--loss); border-color: var(--loss); }
+.cal-cell.loss2 .p, .cal-cell.loss2 .d { color: #fff; }
+.cal-cell.tie { background: var(--tie-soft); }
+.cal-cell.tie .p { color: var(--tie); }
+
+/* Tables */
+.data-tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.data-tbl th, .data-tbl td { padding: 6px 4px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
+.data-tbl th:first-child, .data-tbl td:first-child { text-align: left; }
+.data-tbl th { color: var(--text-sub); font-weight: 700; background: var(--surface-alt); }
+.data-tbl tr.clickable { cursor: pointer; }
+.data-tbl tr.clickable:active { background: var(--surface-alt); }
+
+/* Horizontal Rank Bars */
+.rank-row { margin-bottom: 8px; }
+.rank-top { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 3px; font-weight: 600; }
+.rank-bar { height: 8px; border-radius: 999px; background: var(--border); overflow: hidden; }
+.rank-fill { height: 100%; border-radius: 999px; }
+
+/* Settings */
+.set-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--border); }
+.set-row:last-child { border-bottom: none; }
+.set-info b { font-size: 13px; display: block; }
+.set-info small { font-size: 11px; color: var(--text-sub); }
+.set-ctrl input, .set-ctrl select { padding: 6px 8px; max-width: 165px; text-align: right; }
+
+.btn-std {
+  padding: 8px 12px; border-radius: 9px; font-size: 13px; font-weight: 700;
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+}
+.btn-std:active { transform: scale(0.97); }
+.btn-std.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+.btn-std.gold { background: var(--gold); color: #fff; border-color: var(--gold); }
+.btn-std.info { background: var(--info); color: #fff; border-color: var(--info); }
+.btn-std.danger { background: #d93838; color: #fff; border-color: #d93838; }
+.btn-std.sm { padding: 5px 9px; font-size: 12px; border-radius: 7px; }
+.btn-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+.notice {
+  background: var(--gold-soft); border: 1px solid rgba(198,145,40,0.42);
+  border-radius: 9px; padding: 8px 10px; font-size: 11.5px; line-height: 1.5; margin-bottom: 8px;
+}
+.notice.info { background: var(--info-soft); border-color: rgba(37,99,235,0.32); }
+.notice.warn { background: #fdecec; border-color: rgba(217,56,56,0.4); color: #7f1d1d; }
+body.theme-dark .notice.warn, body.theme-gold .notice.warn { background: #3d1d1d; color: #fecaca; }
+
+.guide-step { display: flex; gap: 9px; padding: 8px; background: var(--surface-alt); border-radius: 9px; margin-bottom: 6px; font-size: 12px; line-height: 1.5; }
+.guide-num { width: 21px; height: 21px; border-radius: 50%; background: var(--primary); color: #fff; font-weight: 800; font-size: 11.5px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+/* Bottom Nav */
+.bottom-nav {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+  height: calc(var(--nav-h) + var(--safe-b));
+  padding-bottom: var(--safe-b);
+  background: var(--surface); border-top: 1px solid var(--border);
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.04);
+}
+.nav-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 10.5px; font-weight: 600; color: var(--text-sub); }
+.nav-btn svg { width: 21px; height: 21px; }
+.nav-btn.active { color: var(--primary); }
+
+/* Modal Bottom Sheet */
+.modal-mask { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.52); display: none; align-items: flex-end; justify-content: center; }
+.modal-mask.open { display: flex; }
+@media (min-width: 580px) { .modal-mask { align-items: center; padding: 16px; } }
+.modal-box {
+  width: 100%; max-width: 540px; max-height: 90vh;
+  background: var(--surface); color: var(--text);
+  border-radius: 17px 17px 0 0; overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: var(--shadow-lg); padding-bottom: var(--safe-b);
+}
+@media (min-width: 580px) { .modal-box { border-radius: 16px; padding-bottom: 0; } }
+.modal-head {
+  padding: 12px 14px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.modal-head h3 { margin: 0; font-size: 15px; font-weight: 800; }
+.modal-head small { display: block; font-size: 11px; color: var(--text-sub); margin-top: 1px; }
+.modal-body { padding: 12px 14px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.modal-foot {
+  padding: 10px 14px; border-top: 1px solid var(--border);
+  display: flex; gap: 7px; justify-content: space-between; align-items: center; flex-wrap: wrap;
+}
+
+.field { margin-bottom: 10px; }
+.field label { display: block; font-size: 11.5px; color: var(--text-sub); font-weight: 700; margin-bottom: 4px; }
+.field input, .field select, .field textarea { width: 100%; padding: 8px 10px; }
+.field-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.quick-chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 5px; }
+.q-chip {
+  font-size: 11.5px; font-weight: 700; padding: 4px 8px; border-radius: 7px;
+  background: var(--surface-alt); border: 1px solid var(--border); color: var(--text);
+}
+.q-chip:active { transform: scale(0.95); }
+.q-chip.on { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+.q-chip.win-btn { color: var(--win); border-color: var(--win); background: var(--win-soft); }
+.q-chip.loss-btn { color: var(--loss); border-color: var(--loss); background: var(--loss-soft); }
+.q-chip.tie-btn { color: var(--tie); border-color: var(--tie); background: var(--tie-soft); }
+
+.preview-strip {
+  padding: 9px 11px; border-radius: 10px; background: var(--surface-alt);
+  border: 1.5px solid var(--border); margin-bottom: 10px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.preview-strip .lbl { font-size: 12px; color: var(--text-sub); font-weight: 700; }
+.preview-strip .val { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+.sub-row {
+  display: grid; grid-template-columns: 1.05fr 1fr 1fr auto; gap: 5px;
+  align-items: center; margin-bottom: 6px;
+}
+.sub-row input, .sub-row select { padding: 6px 6px; width: 100%; min-width: 0; }
+
+/* Toast */
+.toast {
+  position: fixed; left: 50%; top: calc(var(--hdr-h) + var(--safe-t) + 12px);
+  transform: translateX(-50%) translateY(-10px);
+  background: rgba(16, 26, 22, 0.93); color: #fff;
+  padding: 8px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+  z-index: 200; opacity: 0; pointer-events: none; transition: all 0.2s;
+  max-width: 88vw; text-align: center; box-shadow: 0 4px 16px rgba(0,0,0,0.24);
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="app-hdr">
+  <button class="hdr-pill" id="hdrYearPill" onclick="switchTab('settings')">2027羊年</button>
+  <div class="hdr-title">
+    <h1>365期盈亏记账本</h1>
+    <div class="sub" id="hdrSub">澳门六合彩 · 第1–365期单机离线版</div>
+  </div>
+  <div class="hdr-actions">
+    <button class="btn-pnl-toggle" id="btnPnlScheme" onclick="togglePnlScheme()">红赚</button>
+    <button class="btn-add-top" onclick="openQuickLog()">＋记一期</button>
+  </div>
+</header>
+
+<main class="app-main">
+  <div class="notice warn hidden" id="storageWarnBanner">
+    检测到当前浏览器环境限制本地存储（例如 iOS 快捷指令 <code>data:</code> 模式），退出后可能无法自动保留记录。请每次记账后到「设置 → 复制备份文本」存进备忘录，或按指南部署到免费 HTTPS 网址实现永久保存。
+  </div>
+
+  <!-- TAB 1: 总览 -->
+  <section class="tab-panel active" id="tab-dash">
+    <div id="dashHeroWrap"></div>
+    <div id="dashAlertWrap"></div>
+    <div class="dual-summary" id="dashQuickCards"></div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>累计盈亏资金曲线</span>
+        <div class="seg-ctrl" id="curveRangeCtrl">
+          <button class="seg-btn on" data-r="all" onclick="setCurveRange('all')">全部</button>
+          <button class="seg-btn" data-r="month" onclick="setCurveRange('month')">本月</button>
+          <button class="seg-btn" data-r="30" onclick="setCurveRange('30')">近30</button>
+          <button class="seg-btn" data-r="7" onclick="setCurveRange('7')">近7</button>
+        </div>
+      </div>
+      <div class="chart-box" id="dashCurveBox"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>核心绩效与连续统计</span>
+        <small id="dashStreakTag">等待录入</small>
+      </div>
+      <div class="kpi-grid-4" id="dashStatsGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>快捷操作</span>
+        <small id="dashUnloggedHint"></small>
+      </div>
+      <div class="btn-row">
+        <button class="btn-std primary" style="flex:1;" onclick="openQuickLog()">⚡ 记下一期</button>
+        <button class="btn-std" style="flex:1;" onclick="openBulkImportModal()">批量补录</button>
+        <button class="btn-std gold" onclick="exportExcelCSV('all')">导出CSV</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: 第1–365期 记账台账 -->
+  <section class="tab-panel" id="tab-list">
+    <div class="sticky-tools">
+      <div class="tool-row">
+        <input type="text" id="listSearch" placeholder="搜期号/玩法/特码/备注" oninput="renderDrawList()" style="flex:1.4;">
+        <input type="number" id="jumpDrawIn" placeholder="期号1-365" min="1" max="365" style="width:94px;">
+        <button class="btn-std primary sm" onclick="jumpToDrawInput()">跳期</button>
+      </div>
+      <div class="chip-scroll" id="listStatusChips" style="margin-bottom:4px;"></div>
+      <div class="chip-scroll" id="listMonthChips"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:4px 2px 0;font-size:11.5px;color:var(--text-sub);" id="listSummaryBar"></div>
+    </div>
+    <div class="draw-list" id="drawListWrap"></div>
+  </section>
+
+  <!-- TAB 3: 周总结 -->
+  <section class="tab-panel" id="tab-week">
+    <div class="card">
+      <div class="card-title">
+        <span>周总结模式与筛选</span>
+        <div class="seg-ctrl">
+          <button class="seg-btn on" id="wmBtnCal" onclick="setWeekMode('calendar')">自然周</button>
+          <button class="seg-btn" id="wmBtn7" onclick="setWeekMode('block7')">每7期</button>
+        </div>
+      </div>
+      <div class="btn-row" style="justify-content:space-between;margin-bottom:8px;">
+        <div class="chip-scroll" style="padding:0;">
+          <button class="chip on" id="wkOnlyActiveBtn" onclick="setWeekOnlyActive(true)">仅看有记录周</button>
+          <button class="chip" id="wkAllBtn" onclick="setWeekOnlyActive(false)">显示全部周</button>
+        </div>
+        <button class="btn-std sm" onclick="copyCurrentWeekSummary()">复制本周</button>
+      </div>
+      <div id="weekOverviewStrip" class="kpi-grid-4" style="margin-bottom:10px;"></div>
+      <div class="chart-box" id="weekBarChart"></div>
+    </div>
+    <div id="weekListWrap"></div>
+  </section>
+
+  <!-- TAB 4: 月总结 -->
+  <section class="tab-panel" id="tab-month">
+    <div class="card">
+      <div class="card-title">
+        <span>1–12 月度盈亏总览</span>
+        <button class="btn-std sm" onclick="copyCurrentMonthSummary()">复制本月</button>
+      </div>
+      <div class="chart-box" id="monthBarChart" style="margin-bottom:10px;"></div>
+      <div style="overflow-x:auto;">
+        <table class="data-tbl" id="monthCompTable"></table>
+      </div>
+    </div>
+    <div id="monthCardsWrap"></div>
+  </section>
+
+  <!-- TAB 5: 统计 / 备份 / 设置 / 桌面安装 -->
+  <section class="tab-panel" id="tab-settings">
+    <div class="card">
+      <div class="card-title"><span>玩法盈亏排行榜</span><small>按净盈亏排序</small></div>
+      <div id="tagRankWrap"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>星期分布统计（周一至周日）</span><small>含和局期数</small></div>
+      <div style="overflow-x:auto;"><table class="data-tbl" id="weekdayTable"></table></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>账本与显示设置</span>
+        <button class="btn-std sm primary" onclick="runSelfTestModal()">规则自检</button>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>账本年份</b><small>默认2027丁未羊年（共365天=365期）</small></div>
+        <div class="set-ctrl">
+          <select id="setYear" onchange="updateSetting('year', Number(this.value))">
+            <option value="2027">2027 丁未羊年</option>
+            <option value="2026">2026 丙午马年</option>
+            <option value="2028">2028 戊申猴年</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>第 1 期起始日期</b><small>此后第1–365期自动按天顺延</small></div>
+        <div class="set-ctrl" style="display:flex;gap:4px;align-items:center;"><input type="date" id="setStartDate" onchange="updateSetting('startDate', this.value)" style="max-width:142px;"><button class="btn-std sm" onclick="updateSetting('startDate', store.settings.year+'-01-01')" title="重置为1月1日">1/1</button></div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>主题皮肤</b><small>翡翠记账绿 / 羊年鎏金 / 深色</small></div>
+        <div class="set-ctrl">
+          <select id="setTheme" onchange="updateSetting('theme', this.value)">
+            <option value="green">翡翠记账绿</option>
+            <option value="gold">羊年鎏金暗红</option>
+            <option value="dark">护眼深色</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>盈亏配色习惯</b><small>红赚绿亏（国内）或 绿赚红亏（国际）</small></div>
+        <div class="set-ctrl">
+          <select id="setPnlScheme" onchange="updateSetting('pnlScheme', this.value)">
+            <option value="cn">红赚绿亏</option>
+            <option value="intl">绿赚红亏</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>初始本金（元）</b><small>用于计算当前账户总余额</small></div>
+        <div class="set-ctrl"><input type="number" id="setInitBankroll" step="100" placeholder="0" onchange="updateSetting('initBankroll', Number(this.value)||0)"></div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>默认单期投注（元）</b><small>点「＋记一期」时自动预填</small></div>
+        <div class="set-ctrl"><input type="number" id="setDefStake" step="10" placeholder="如 100" onchange="updateSetting('defaultStake', Number(this.value)||0)"></div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>默认参考赔率（倍）</b><small>用于编辑器内一键按赔率算回款</small></div>
+        <div class="set-ctrl"><input type="number" id="setDefOdds" step="0.5" min="1" placeholder="47" onchange="updateSetting('defaultOdds', Number(this.value)||47)"></div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>月度止损上限（元）</b><small>设为0不提醒；超出时顶部提示</small></div>
+        <div class="set-ctrl"><input type="number" id="setMonthStopLoss" step="100" min="0" placeholder="0" onchange="updateSetting('monthStopLoss', Math.max(0, Number(this.value)||0))"></div>
+      </div>
+
+      <div class="set-row">
+        <div class="set-info"><b>月度盈利目标（元）</b><small>设为0不显示目标进度条</small></div>
+        <div class="set-ctrl"><input type="number" id="setMonthGoal" step="100" min="0" placeholder="0" onchange="updateSetting('monthGoal', Math.max(0, Number(this.value)||0))"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>数据备份、导出与管理</span></div>
+      <div class="btn-row" style="margin-bottom:8px;">
+        <button class="btn-std sm primary" onclick="exportExcelCSV('all')">导出全年 CSV（Excel）</button>
+        <button class="btn-std sm" onclick="exportBackupJSON()">导出 JSON 备份</button>
+        <button class="btn-std sm info" onclick="copyBackupJSON()">复制备份文本</button>
+        <button class="btn-std sm" onclick="openRestoreModal()">粘贴恢复</button>
+      </div>
+      <div class="btn-row">
+        <button class="btn-std sm gold" onclick="openDemoDataConfirm()">载入 30 期演示数据</button>
+        <button class="btn-std sm" onclick="openBulkImportModal()">批量导入期数</button>
+        <button class="btn-std sm danger" onclick="openResetAllModal()">清空全部记录</button>
+      </div>
+      <div style="font-size:11px;color:var(--text-sub);margin-top:7px;">
+        CSV 文件内含 UTF-8 BOM，微信/电脑用 Excel 或 WPS 直接双击打开不乱码，包含第 1–365 期明细与周/月汇总表。
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>iPhone 添加到桌面 · 零 404 安装指南</span></div>
+      <div class="notice">
+        聊天临时链接过期后从桌面打开会报 <b>404</b>；iOS Safari 也不能直接把「文件 App 本地 HTML」加到主屏幕。请下载本文件后任选下方稳定方式：
+      </div>
+      <div class="btn-row" style="margin-bottom:10px;">
+        <button class="btn-std sm primary" onclick="downloadSelfHTML()">下载单文件 HTML</button>
+        <button class="btn-std sm" onclick="copySelfHTML()">复制完整源码</button>
+        <button class="btn-std sm gold" onclick="downloadIconPNG()">下载图标 PNG</button>
+      </div>
+      <div style="font-weight:800;font-size:12.5px;color:var(--info);margin-bottom:5px;">方案 A（最推荐 · 真全屏 App · 存档永久不丢）</div>
+      <div class="guide-step"><div class="guide-num">1</div><div>将下载的文件改名为 <code>index.html</code>，免费上传到 <b>GitHub Pages / Cloudflare Pages / Netlify Drop</b>，得到一个永久 HTTPS 网址。</div></div>
+      <div class="guide-step"><div class="guide-num">2</div><div>用 <b>iPhone 自带 Safari</b> 打开该网址 → 点底部「分享」→ <b>添加到主屏幕</b>，即得独立全屏桌面图标，永不 404、账本长期保存。</div></div>
+      <div style="font-weight:800;font-size:12.5px;color:var(--primary);margin:9px 0 5px;">方案 B（纯离线单机 · 无需联网）</div>
+      <div class="guide-step"><div class="guide-num">1</div><div>把 HTML 存入「文件 → iCloud Drive/Shortcuts」。打开 iOS「快捷指令」新建指令，依次添加：① <b>获取文件</b> → ② <b>Base64 编码</b>（关闭折行）→ ③ <b>URL</b> 填 <code>data:text/html;charset=utf-8;base64,[编码]</code> → ④ <b>打开 URL</b>。</div></div>
+      <div class="guide-step"><div class="guide-num">2</div><div>将该快捷指令「添加到主屏幕」并配上上方导出的「账 365记账」PNG 图标。提醒：离线 data 模式重启后可能清除缓存，记账后请养成点「复制备份文本」存备忘录的习惯。</div></div>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-tab="dash" onclick="switchTab('dash')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h4v8H3zM10 9h4v12h-4zM17 4h4v17h-4z"/></svg>
+    <span>总览</span>
+  </button>
+  <button class="nav-btn" data-tab="list" onclick="switchTab('list')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg>
+    <span>记账</span>
+  </button>
+  <button class="nav-btn" data-tab="week" onclick="switchTab('week')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h8M8 18h5"/></svg>
+    <span>周总结</span>
+  </button>
+  <button class="nav-btn" data-tab="month" onclick="switchTab('month')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M12 3a9 9 0 0 1 9 9h-9z"/></svg>
+    <span>月总结</span>
+  </button>
+  <button class="nav-btn" data-tab="settings" onclick="switchTab('settings')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    <span>统计/设置</span>
+  </button>
+</nav>
+
+<div class="modal-mask" id="modalMask" onclick="if(event.target===this) closeModal()">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><h3 id="modalTitle">标题</h3><small id="modalSub"></small></div>
+      <button onclick="closeModal()" aria-label="关闭" style="font-size:23px;color:var(--text-sub);padding:0 6px;">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-foot" id="modalFoot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* =========================================================
+   1. CONSTANTS & MARK SIX 2027 REFERENCE
+   ========================================================= */
+const TOTAL_DRAWS = 365;
+const STORAGE_KEY = "macau_ledger_365_v1";
+const WEEKDAYS = ["周日","周一","周二","周三","周四","周五","周六"];
+const PLAY_TAGS = ["特码","生肖","波色","尾数","平码","二中二","三中三","五不中","其他"];
+const ZODIAC_ORDER = ["鼠","牛","虎","兔","龙","蛇","马","羊","猴","鸡","狗","猪"];
+const RED_BALLS = new Set([1,2,7,8,12,13,18,19,23,24,29,30,34,35,40,45,46]);
+const BLUE_BALLS = new Set([3,4,9,10,14,15,20,25,26,31,36,37,41,42,47,48]);
+const GREEN_BALLS = new Set([5,6,11,16,17,21,22,27,28,32,33,38,39,43,44,49]);
+
+function ballWave(n) { return RED_BALLS.has(n) ? "r" : BLUE_BALLS.has(n) ? "b" : GREEN_BALLS.has(n) ? "g" : "g"; }
+function ballZodiac(n, year) {
+  const birthYear = year + 1 - n;
+  return ZODIAC_ORDER[((birthYear - 4) % 12 + 12) % 12];
+}
+function yearZodiacLabel(yr) {
+  const stems = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
+  const branches = ["子","丑","寅","卯","辰","巳","午","未","申","酉","戌","亥"];
+  const idx = ((yr - 4) % 60 + 60) % 60;
+  return { gz: stems[idx % 10] + branches[idx % 12], zd: ZODIAC_ORDER[idx % 12] };
+}
+
+/* =========================================================
+   2. DATE UTILITIES (Strict Local Arithmetic — Zero TZ Drift!)
+   ========================================================= */
+function parseDateLocal(str) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str || "");
+  if (!m) return null;
+  return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+}
+function fmtDateLocal(dt) {
+  const y = dt.getFullYear();
+  const m = String(dt.getMonth() + 1).padStart(2, "0");
+  const d = String(dt.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+function addDaysStr(baseStr, offset) {
+  const dt = parseDateLocal(baseStr) || new Date(2027, 0, 1);
+  dt.setDate(dt.getDate() + offset);
+  return fmtDateLocal(dt);
+}
+function todayStr() { return fmtDateLocal(new Date()); }
+function shortDate(dateStr) {
+  const dt = parseDateLocal(dateStr);
+  if (!dt) return dateStr;
+  return `${dt.getMonth() + 1}/${dt.getDate()}`;
+}
+function weekdayOf(dateStr) {
+  const dt = parseDateLocal(dateStr);
+  return dt ? dt.getDay() : 0; // 0=Sun..6=Sat
+}
+// ISO Monday-based week key for calendar grouping
+function getMonWeekInfo(dateStr) {
+  const dt = parseDateLocal(dateStr);
+  if (!dt) return { key: "0000-00-00", start: dateStr, end: dateStr, label: "未知周" };
+  const dow = dt.getDay(); // 0=Sun, 1=Mon..6=Sat
+  const diffToMon = dow === 0 ? -6 : 1 - dow;
+  const mon = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + diffToMon);
+  const sun = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + 6);
+  return {
+    key: fmtDateLocal(mon),
+    start: fmtDateLocal(mon),
+    end: fmtDateLocal(sun)
+  };
+}
+
+/* =========================================================
+   3. EXACT CENTS MONEY UTILITIES (Zero Float Drift!)
+   ========================================================= */
+function toCents(v) {
+  const num = typeof v === "string" ? parseFloat(v.replace(/[,，\s¥￥]/g, "")) : Number(v);
+  if (!Number.isFinite(num)) return 0;
+  return Math.round(num * 100);
+}
+function centsToNumStr(c) {
+  const abs = Math.abs(c);
+  if (abs === 0) return "0";
+  const sign = c < 0 ? "-" : "";
+  if (abs % 100 === 0) return sign + (abs / 100).toFixed(0);
+  if (abs % 10 === 0) return sign + (abs / 100).toFixed(1);
+  return sign + (abs / 100).toFixed(2);
+}
+function fmtMoney(c, withSign = false, symbol = "¥") {
+  const sign = c < 0 ? "-" : (withSign && c > 0 ? "+" : "");
+  const abs = Math.abs(c);
+  const intPart = Math.floor(abs / 100).toLocaleString("en-US");
+  const frac = abs % 100;
+  const fracStr = frac === 0 ? "" : "." + String(frac).padStart(2, "0");
+  return sign + symbol + intPart + fracStr;
+}
+function fmtMoneyShort(c) {
+  const abs = Math.abs(c) / 100;
+  const sign = c < 0 ? "-" : c > 0 ? "+" : "";
+  if (abs >= 10000) return sign + (abs / 10000).toFixed(1) + "万";
+  if (abs >= 1000) return sign + (abs / 1000).toFixed(1) + "k";
+  return sign + (abs % 1 === 0 ? abs.toFixed(0) : abs.toFixed(1));
+}
+function fmtPct(num, denom) {
+  if (!denom || denom <= 0) return "0.0%";
+  return ((num / denom) * 100).toFixed(1) + "%";
+}
+
+/* =========================================================
+   4. STATE & STORAGE
+   ========================================================= */
+const DEFAULT_SETTINGS = {
+  year: 2027,
+  startDate: "2027-01-01",
+  theme: "green",
+  pnlScheme: "cn",       // cn (红赚绿亏) | intl (绿赚红亏)
+  initBankroll: 0,       // yuan
+  defaultStake: 0,       // yuan
+  defaultOdds: 47,
+  monthStopLoss: 0,      // yuan
+  monthGoal: 0,          // yuan
+  weekMode: "calendar"   // calendar | block7
+};
+
+let store = {
+  settings: Object.assign({}, DEFAULT_SETTINGS),
+  // entries[drawNumStr] = { stakeC: int, payoutC: int, status: 'played'|'skip', tag: '', ball: '', note: '', date: '' (optional override), subs: [{tag, stakeC, payoutC}], isDemo?: bool }
+  entries: {}
+};
+
+let ui = {
+  tab: "dash",
+  curveRange: "all",     // all | month | 30 | 7
+  listStatus: "all",     // all | played | empty | win | loss | tie | skip
+  listMonth: 0,          // 0 = 全年, 1..12
+  weekOnlyActive: true,
+  expandedWeeks: new Set(),
+  expandedMonths: new Set([new Date().getMonth() + 1]),
+  storageOk: true
+};
+
+function testLocalStorage() {
+  try {
+    const k = "__ls_chk__";
+    localStorage.setItem(k, "1");
+    localStorage.removeItem(k);
+    return true;
+  } catch (e) { return false; }
+}
+function loadStore() {
+  ui.storageOk = testLocalStorage();
+  if (!ui.storageOk) {
+    document.getElementById("storageWarnBanner").classList.remove("hidden");
+    return;
+  }
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const obj = JSON.parse(raw);
+    if (obj && typeof obj === "object") {
+      if (obj.settings) store.settings = Object.assign({}, DEFAULT_SETTINGS, obj.settings);
+      if (obj.entries && typeof obj.entries === "object") store.entries = obj.entries;
+    }
+  } catch (e) {}
+}
+function saveStore() {
+  if (!ui.storageOk) return;
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); }
+  catch (e) {
+    ui.storageOk = false;
+    document.getElementById("storageWarnBanner").classList.remove("hidden");
+  }
+}
+
+/* =========================================================
+   5. CORE COMPUTATION ENGINE (Single Source of Truth)
+   ========================================================= */
+function getDrawDate(n) {
+  const e = store.entries[String(n)];
+  if (e && e.date && parseDateLocal(e.date)) return e.date;
+  return addDaysStr(store.settings.startDate || `${store.settings.year}-01-01`, n - 1);
+}
+
+function getAllDrawsComputed() {
+  const rows = [];
+  let cumC = 0, peakC = 0, maxDrawdownC = 0;
+  let totalStakeC = 0, totalPayoutC = 0, totalPnlC = 0;
+  let playedCnt = 0, winCnt = 0, lossCnt = 0, tieCnt = 0, skipCnt = 0;
+  let maxWinC = 0, maxWinNo = 0, maxLossC = 0, maxLossNo = 0;
+  let curWinRun = 0, curLossRun = 0, maxWinRun = 0, maxLossRun = 0;
+  let lastStreakType = "", lastStreakLen = 0;
+
+  for (let n = 1; n <= TOTAL_DRAWS; n++) {
+    const e = store.entries[String(n)] || null;
+    const date = getDrawDate(n);
+    const dt = parseDateLocal(date);
+    const month = dt ? dt.getMonth() + 1 : 1;
+    const dow = dt ? dt.getDay() : 0;
+
+    let status = "empty"; // empty | win | loss | tie | skip
+    let stakeC = 0, payoutC = 0, pnlC = 0;
+    if (e) {
+      if (e.status === "skip") {
+        status = "skip"; skipCnt++;
+      } else {
+        stakeC = Math.round(Number(e.stakeC) || 0);
+        payoutC = Math.round(Number(e.payoutC) || 0);
+        pnlC = payoutC - stakeC;
+        status = pnlC > 0 ? "win" : pnlC < 0 ? "loss" : "tie";
+        playedCnt++;
+        totalStakeC += stakeC;
+        totalPayoutC += payoutC;
+        totalPnlC += pnlC;
+        cumC += pnlC;
+
+        if (cumC > peakC) peakC = cumC;
+        const dd = peakC - cumC;
+        if (dd > maxDrawdownC) maxDrawdownC = dd;
+
+        if (status === "win") {
+          winCnt++;
+          if (pnlC > maxWinC) { maxWinC = pnlC; maxWinNo = n; }
+          curWinRun++; curLossRun = 0;
+          if (curWinRun > maxWinRun) maxWinRun = curWinRun;
+          lastStreakType = "win"; lastStreakLen = curWinRun;
+        } else if (status === "loss") {
+          lossCnt++;
+          if (pnlC < maxLossC) { maxLossC = pnlC; maxLossNo = n; }
+          curLossRun++; curWinRun = 0;
+          if (curLossRun > maxLossRun) maxLossRun = curLossRun;
+          lastStreakType = "loss"; lastStreakLen = curLossRun;
+        } else {
+          tieCnt++;
+          // Tie pauses active win/loss streaks cleanly without falsely turning into loss
+          curWinRun = 0; curLossRun = 0;
+          lastStreakType = "tie"; lastStreakLen = 1;
+        }
+      }
+    }
+    rows.push({
+      n, date, month, dow, status,
+      stakeC, payoutC, pnlC,
+      cumC: (status === "win" || status === "loss" || status === "tie") ? cumC : null,
+      tag: e ? (e.tag || "") : "",
+      ball: e ? (e.ball || "") : "",
+      note: e ? (e.note || "") : "",
+      subs: e && Array.isArray(e.subs) ? e.subs : [],
+      raw: e
+    });
+  }
+
+  return {
+    rows,
+    summary: {
+      totalStakeC, totalPayoutC, totalPnlC,
+      playedCnt, winCnt, lossCnt, tieCnt, skipCnt,
+      maxWinC, maxWinNo, maxLossC, maxLossNo,
+      maxWinRun, maxLossRun, maxDrawdownC, peakC,
+      lastStreakType, lastStreakLen,
+      avgStakeC: playedCnt ? Math.round(totalStakeC / playedCnt) : 0,
+      avgPnlC: playedCnt ? Math.round(totalPnlC / playedCnt) : 0
+    }
+  };
+}
+
+function groupByWeeks(rows, mode) {
+  const map = new Map();
+  if (mode === "block7") {
+    for (let w = 1; w <= 53; w++) {
+      const a = (w - 1) * 7 + 1, b = Math.min(TOTAL_DRAWS, w * 7);
+      map.set("B" + w, {
+        key: "B" + w, idx: w,
+        title: `第 ${w} 周`,
+        rangeLabel: `第${a}–${b}期 (${shortDate(rows[a-1].date)}–${shortDate(rows[b-1].date)})`,
+        rows: [], stakeC: 0, payoutC: 0, pnlC: 0, played: 0, win: 0, loss: 0, tie: 0, maxWinC: 0, maxLossC: 0
+      });
+    }
+    rows.forEach(r => {
+      const w = Math.ceil(r.n / 7);
+      addRowToBucket(map.get("B" + w), r);
+    });
+  } else {
+    rows.forEach(r => {
+      const info = getMonWeekInfo(r.date);
+      if (!map.has(info.key)) {
+        map.set(info.key, {
+          key: info.key, idx: map.size + 1,
+          title: `第 ${map.size + 1} 周`,
+          rangeLabel: `${shortDate(info.start)}–${shortDate(info.end)}`,
+          rows: [], stakeC: 0, payoutC: 0, pnlC: 0, played: 0, win: 0, loss: 0, tie: 0, maxWinC: 0, maxLossC: 0
+        });
+      }
+      addRowToBucket(map.get(info.key), r);
+    });
+    // Sort chronologically & re-index
+    const arr = Array.from(map.values()).sort((a, b) => a.key.localeCompare(b.key));
+    arr.forEach((wk, i) => {
+      wk.idx = i + 1;
+      wk.title = `第 ${i + 1} 周`;
+      if (wk.rows.length) {
+        const minN = wk.rows[0].n, maxN = wk.rows[wk.rows.length - 1].n;
+        wk.rangeLabel = `${shortDate(wk.rows[0].date)}–${shortDate(wk.rows[wk.rows.length-1].date)} · 第${minN}${minN===maxN?"":"–"+maxN}期`;
+      }
+    });
+    return arr;
+  }
+  return Array.from(map.values());
+}
+
+function groupByMonths(rows) {
+  const buckets = Array.from({length: 12}, (_, i) => ({
+    month: i + 1,
+    title: `${i + 1}月`,
+    rows: [], stakeC: 0, payoutC: 0, pnlC: 0, played: 0, win: 0, loss: 0, tie: 0,
+    maxWinC: 0, maxLossC: 0, cumEndC: 0, byTag: {}
+  }));
+  rows.forEach(r => {
+    const b = buckets[Math.max(0, Math.min(11, r.month - 1))];
+    addRowToBucket(b, r);
+    if (r.status === "win" || r.status === "loss" || r.status === "tie") {
+      if (r.subs && r.subs.length) {
+        r.subs.forEach(s => {
+          const tk = s.tag || "未分类";
+          if (!b.byTag[tk]) b.byTag[tk] = { stakeC: 0, pnlC: 0, cnt: 0 };
+          b.byTag[tk].stakeC += s.stakeC;
+          b.byTag[tk].pnlC += (s.payoutC - s.stakeC);
+          b.byTag[tk].cnt++;
+        });
+      } else {
+        const tk = r.tag || "未分类";
+        if (!b.byTag[tk]) b.byTag[tk] = { stakeC: 0, pnlC: 0, cnt: 0 };
+        b.byTag[tk].stakeC += r.stakeC;
+        b.byTag[tk].pnlC += r.pnlC;
+        b.byTag[tk].cnt++;
+      }
+    }
+  });
+  let running = 0;
+  buckets.forEach(b => { running += b.pnlC; b.cumEndC = running; });
+  return buckets;
+}
+
+function addRowToBucket(b, r) {
+  b.rows.push(r);
+  if (r.status === "win" || r.status === "loss" || r.status === "tie") {
+    b.played++;
+    b.stakeC += r.stakeC;
+    b.payoutC += r.payoutC;
+    b.pnlC += r.pnlC;
+    if (r.status === "win") b.win++;
+    else if (r.status === "loss") b.loss++;
+    else b.tie++;
+    if (r.pnlC > b.maxWinC) b.maxWinC = r.pnlC;
+    if (r.pnlC < b.maxLossC) b.maxLossC = r.pnlC;
+  }
+}
+
+function pnlCls(c) { return c > 0 ? "c-win" : c < 0 ? "c-loss" : "c-tie"; }
+
+function findDefaultDrawNum(rows) {
+  const td = todayStr();
+  const hitToday = rows.find(r => r.date === td);
+  if (hitToday) return hitToday.n;
+  const firstEmpty = rows.find(r => r.status === "empty");
+  return firstEmpty ? firstEmpty.n : TOTAL_DRAWS;
+}
+
+/* =========================================================
+   6. APPEARANCE & HEADER SYNC
+   ========================================================= */
+function applyAppearance() {
+  const s = store.settings;
+  document.body.classList.toggle("theme-gold", s.theme === "gold");
+  document.body.classList.toggle("theme-dark", s.theme === "dark");
+  document.body.classList.toggle("pnl-intl", s.pnlScheme === "intl");
+  document.getElementById("metaThemeColor").setAttribute("content",
+    s.theme === "gold" ? "#221913" : s.theme === "dark" ? "#172027" : "#0d6e52"
+  );
+  const yInfo = yearZodiacLabel(s.year);
+  document.getElementById("hdrYearPill").textContent = `${s.year}${yInfo.zd}年`;
+  document.getElementById("hdrSub").textContent = `${s.year}${yInfo.gz}${yInfo.zd}年 · 第1–365期单机离线版`;
+  document.getElementById("btnPnlScheme").textContent = s.pnlScheme === "intl" ? "绿赚" : "红赚";
+
+  // Sync settings inputs
+  document.getElementById("setYear").value = String(s.year);
+  document.getElementById("setStartDate").value = s.startDate || `${s.year}-01-01`;
+  document.getElementById("setTheme").value = s.theme;
+  document.getElementById("setPnlScheme").value = s.pnlScheme;
+  document.getElementById("setInitBankroll").value = s.initBankroll ? String(s.initBankroll) : "";
+  document.getElementById("setDefStake").value = s.defaultStake ? String(s.defaultStake) : "";
+  document.getElementById("setDefOdds").value = String(s.defaultOdds || 47);
+  document.getElementById("setMonthStopLoss").value = s.monthStopLoss ? String(s.monthStopLoss) : "";
+  document.getElementById("setMonthGoal").value = s.monthGoal ? String(s.monthGoal) : "";
+  document.getElementById("wmBtnCal").classList.toggle("on", s.weekMode === "calendar");
+  document.getElementById("wmBtn7").classList.toggle("on", s.weekMode === "block7");
+}
+
+function updateSetting(k, v) {
+  store.settings[k] = v;
+  if (k === "year" && !store.entries["1"]) {
+    store.settings.startDate = `${v}-01-01`;
+  }
+  saveStore();
+  applyAppearance();
+  renderCurrentTab();
+  showToast("设置已更新");
+}
+function togglePnlScheme() {
+  updateSetting("pnlScheme", store.settings.pnlScheme === "intl" ? "cn" : "intl");
+}
+
+/* =========================================================
+   7. SVG CHARTS (Zero CDN — Crisp Retina Mobile Scaling)
+   ========================================================= */
+function buildLineChartSVG(points) {
+  if (!points.length) {
+    return `<div class="chart-empty">暂无已记账期数，点右上角「＋记一期」开始记录即可实时绘制资金曲线。</div>`;
+  }
+  const W = 600, H = 195, PL = 52, PR = 16, PT = 22, PB = 28;
+  const vals = points.map(p => p.cumC);
+  let minV = Math.min(0, ...vals), maxV = Math.max(0, ...vals);
+  if (minV === maxV) { minV -= 10000; maxV += 10000; }
+  const pad = (maxV - minV) * 0.14;
+  minV -= pad; maxV += pad;
+
+  const xAt = i => points.length === 1 ? (PL + W - PR) / 2 : PL + (i / (points.length - 1)) * (W - PL - PR);
+  const yAt = v => PT + ((maxV - v) / (maxV - minV)) * (H - PT - PB);
+  const y0 = yAt(0);
+
+  const lineD = points.map((p, i) => `${i===0?"M":"L"}${xAt(i).toFixed(1)},${yAt(p.cumC).toFixed(1)}`).join(" ");
+  const areaD = lineD + ` L${xAt(points.length-1).toFixed(1)},${y0.toFixed(1)} L${xAt(0).toFixed(1)},${y0.toFixed(1)} Z`;
+  const lastC = points[points.length - 1].cumC;
+  const strokeCol = lastC >= 0 ? "var(--win)" : "var(--loss)";
+
+  // Y grid ticks (3 lines)
+  const ticks = [maxV, 0, minV];
+  const grids = ticks.map(v => {
+    const y = yAt(v).toFixed(1);
+    const isZero = Math.abs(v) < 1;
+    return `<line x1="${PL}" y1="${y}" x2="${W-PR}" y2="${y}" stroke="${isZero?"var(--border-strong)":"var(--border)"}" stroke-dasharray="${isZero?"":"4,4"}" stroke-width="${isZero?"1.4":"1"}"/>
+            <text x="${PL-6}" y="${Number(y)+3.5}" text-anchor="end" font-size="10.5" fill="var(--text-sub)">${fmtMoneyShort(v)}</text>`;
+  }).join("");
+
+  // Peak & Trough markers
+  let maxIdx = 0, minIdx = 0;
+  points.forEach((p, i) => {
+    if (p.cumC > points[maxIdx].cumC) maxIdx = i;
+    if (p.cumC < points[minIdx].cumC) minIdx = i;
+  });
+  const dots = [];
+  if (points.length <= 40) {
+    points.forEach((p, i) => {
+      dots.push(`<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(p.cumC).toFixed(1)}" r="2.6" fill="${p.cumC>=0?"var(--win)":"var(--loss)"}"/>`);
+    });
+  }
+  const endX = xAt(points.length - 1), endY = yAt(lastC);
+  dots.push(`<circle cx="${endX.toFixed(1)}" cy="${endY.toFixed(1)}" r="4.5" fill="${strokeCol}" stroke="var(--surface)" stroke-width="2"/>`);
+
+  const lblStart = points.length === 1 ? "" : `第${points[0].n}期`;
+  const lblEnd = points.length === 1 ? "" : `第${points[points.length-1].n}期`;
+  const lblMid = points.length === 1 ? `第${points[0].n}期` : (points.length >= 3 ? `第${points[Math.floor(points.length/2)].n}期` : "");
+
+  return `
+  <svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="${strokeCol}" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="${strokeCol}" stop-opacity="0.02"/>
+      </linearGradient>
+    </defs>
+    ${grids}
+    <path d="${areaD}" fill="url(#areaGrad)"/>
+    <path d="${lineD}" fill="none" stroke="${strokeCol}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    ${dots.join("")}
+    ${lblStart ? `<text x="${PL}" y="${H-8}" font-size="10.5" fill="var(--text-muted)">${lblStart}</text>` : ""}
+    ${lblMid ? `<text x="${(PL+W-PR)/2}" y="${H-8}" text-anchor="middle" font-size="10.5" fill="var(--text-muted)">${lblMid}</text>` : ""}
+    ${lblEnd ? `<text x="${W-PR}" y="${H-8}" text-anchor="end" font-size="10.5" fill="var(--text-muted)">${lblEnd}</text>` : ""}
+    <text x="${xAt(maxIdx).toFixed(1)}" y="${Math.max(12, yAt(points[maxIdx].cumC)-7).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--text-sub)">高 ${fmtMoneyShort(points[maxIdx].cumC)}</text>
+  </svg>`;
+}
+
+function buildBarChartSVG(items, onClickPrefix) {
+  if (!items.length) return `<div class="chart-empty">暂无有记录周期</div>`;
+  const maxAbs = Math.max(10000, ...items.map(it => Math.abs(it.val)));
+  const count = items.length;
+  const barSlot = count > 24 ? 26 : Math.max(36, 540 / Math.max(1, count));
+  const PL = 46, PR = 12, PT = 20, PB = 28;
+  const W = Math.max(360, PL + PR + count * barSlot);
+  const H = 178, y0 = PT + (H - PT - PB) / 2, halfH = (H - PT - PB) / 2 - 4;
+
+  const bars = items.map((it, i) => {
+    const cx = PL + i * barSlot + barSlot / 2;
+    const bw = Math.min(24, Math.max(10, barSlot * 0.62));
+    const h = Math.max(it.val === 0 ? 1 : 3, (Math.abs(it.val) / maxAbs) * halfH);
+    const y = it.val >= 0 ? y0 - h : y0;
+    const col = it.val > 0 ? "var(--win)" : it.val < 0 ? "var(--loss)" : "var(--border-strong)";
+    const lblY = it.val >= 0 ? Math.max(12, y - 4) : Math.min(H - PB - 2, y + h + 11);
+    return `<g style="cursor:pointer;" onclick="${onClickPrefix}('${esc(it.key)}')">
+      <rect x="${(cx-bw/2).toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${col}"/>
+      ${count <= 16 && it.val !== 0 ? `<text x="${cx.toFixed(1)}" y="${lblY.toFixed(1)}" text-anchor="middle" font-size="9" font-weight="700" fill="${col}">${fmtMoneyShort(it.val)}</text>` : ""}
+      <text x="${cx.toFixed(1)}" y="${H-9}" text-anchor="middle" font-size="9.5" fill="var(--text-sub)">${esc(it.label)}</text>
+    </g>`;
+  }).join("");
+
+  return `<svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.min(W, 640)}px;width:${count>14?W+'px':'100%'};height:auto;" xmlns="http://www.w3.org/2000/svg">
+    <line x1="${PL}" y1="${y0}" x2="${W-PR}" y2="${y0}" stroke="var(--border-strong)" stroke-width="1.2"/>
+    <text x="${PL-5}" y="${PT+6}" text-anchor="end" font-size="9.5" fill="var(--text-muted)">${fmtMoneyShort(maxAbs)}</text>
+    <text x="${PL-5}" y="${y0+3.5}" text-anchor="end" font-size="9.5" fill="var(--text-muted)">0</text>
+    <text x="${PL-5}" y="${H-PB-2}" text-anchor="end" font-size="9.5" fill="var(--text-muted)">${fmtMoneyShort(-maxAbs)}</text>
+    ${bars}
+  </svg>`;
+}
+
+/* =========================================================
+   8. TAB 1: DASHBOARD
+   ========================================================= */
+function setCurveRange(r) {
+  ui.curveRange = r;
+  document.querySelectorAll("#curveRangeCtrl .seg-btn").forEach(b => b.classList.toggle("on", b.dataset.r === r));
+  renderDash();
+}
+
+function renderDash() {
+  const { rows, summary: s } = getAllDrawsComputed();
+  const roi = s.totalStakeC > 0 ? ((s.totalPnlC / s.totalStakeC) * 100).toFixed(1) + "%" : "0.0%";
+  const initC = toCents(store.settings.initBankroll || 0);
+  const balanceC = initC + s.totalPnlC;
+  const pctDone = ((s.playedCnt + s.skipCnt) / TOTAL_DRAWS) * 100;
+  const heroSignColor = s.totalPnlC === 0 ? "#fff" : (store.settings.pnlScheme === "intl"
+    ? (s.totalPnlC > 0 ? "#6ef0b4" : "#ff9b9b")
+    : (s.totalPnlC > 0 ? "#ffaaa6" : "#6ef0b4"));
+
+  document.getElementById("dashHeroWrap").innerHTML = `
+  <div class="hero-card">
+    <div class="hero-top">
+      <div>
+        <div class="hero-lbl">${store.settings.year} 年度累计净盈亏（第1–365期）</div>
+        <div class="hero-num" style="color:${heroSignColor};">${fmtMoney(s.totalPnlC, true)}</div>
+        <div class="hero-sub">
+          <span>ROI ${roi}</span>
+          <span>·</span>
+          <span>胜率 ${fmtPct(s.winCnt, s.playedCnt)}</span>
+          ${initC > 0 ? `<span>·</span><span>余额 ${fmtMoney(balanceC)}</span>` : ""}
+        </div>
+      </div>
+      <div class="hero-badge">${s.playedCnt}/${TOTAL_DRAWS} 期</div>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-item"><div class="k">累计总投注</div><div class="v">${fmtMoney(s.totalStakeC)}</div></div>
+      <div class="hero-item"><div class="k">累计总回款</div><div class="v">${fmtMoney(s.totalPayoutC)}</div></div>
+      <div class="hero-item"><div class="k">最大回撤</div><div class="v">${fmtMoney(s.maxDrawdownC)}</div></div>
+    </div>
+    <div class="prog-track"><div class="prog-fill" style="width:${pctDone.toFixed(1)}%;"></div></div>
+    <div class="prog-meta">
+      <span>已记录 ${s.playedCnt} 期${s.skipCnt?`（休市 ${s.skipCnt}）`:""}</span>
+      <span>年度进度 ${pctDone.toFixed(1)}%</span>
+    </div>
+  </div>`;
+
+  // Current Month & Current Week quick cards
+  const td = todayStr();
+  const tdMonth = (parseDateLocal(td) || new Date(2027, 0, 1)).getMonth() + 1;
+  const months = groupByMonths(rows);
+  const curM = months[tdMonth - 1];
+  const weeks = groupByWeeks(rows, store.settings.weekMode);
+  const curW = weeks.find(w => w.rows.some(r => r.date === td)) || weeks.filter(w => w.played > 0).slice(-1)[0] || weeks[0];
+
+  document.getElementById("dashQuickCards").innerHTML = `
+    <button class="mini-sum-card" onclick="switchTab('week')">
+      <div class="t"><span>本周总结</span><span>›</span></div>
+      <div class="v ${pnlCls(curW.pnlC)}">${fmtMoney(curW.pnlC, true)}</div>
+      <div class="m">${curW.title} · 已记 ${curW.played} 期 · 投 ${fmtMoneyShort(curW.stakeC)}</div>
+    </button>
+    <button class="mini-sum-card" onclick="switchTab('month')">
+      <div class="t"><span>${curM.title}总结</span><span>›</span></div>
+      <div class="v ${pnlCls(curM.pnlC)}">${fmtMoney(curM.pnlC, true)}</div>
+      <div class="m">已记 ${curM.played} 期 · ROI ${curM.stakeC?((curM.pnlC/curM.stakeC)*100).toFixed(1)+"%":"0%"}</div>
+    </button>
+  `;
+
+  // Optional Budget / Stop-Loss / Goal Banner
+  const slC = toCents(store.settings.monthStopLoss || 0);
+  const glC = toCents(store.settings.monthGoal || 0);
+  let alertHtml = "";
+  if (slC > 0 || glC > 0) {
+    let bars = "";
+    if (slC > 0) {
+      const lossUsed = Math.max(0, -curM.pnlC);
+      const ratio = Math.min(100, (lossUsed / slC) * 100);
+      const over = lossUsed >= slC;
+      bars += `<div class="budget-bar">
+        <div class="lbl"><span>${curM.title}止损上限 (${fmtMoney(slC)})</span><span class="${over?'c-loss':''}">${over?'已达止损上限 · ':''}${fmtMoney(lossUsed)} (${ratio.toFixed(0)}%)</span></div>
+        <div class="bar-bg"><div class="bar-fg" style="width:${ratio}%;background:${over?'#d93838':'var(--gold)'};"></div></div>
+      </div>`;
+    }
+    if (glC > 0) {
+      const gainDone = Math.max(0, curM.pnlC);
+      const ratio = Math.min(100, (gainDone / glC) * 100);
+      bars += `<div class="budget-bar" style="margin-top:8px;">
+        <div class="lbl"><span>${curM.title}盈利目标 (${fmtMoney(glC)})</span><span>${fmtMoney(gainDone)} (${ratio.toFixed(0)}%)</span></div>
+        <div class="bar-bg"><div class="bar-fg" style="width:${ratio}%;background:var(--primary);"></div></div>
+      </div>`;
+    }
+    alertHtml = `<div class="card" style="padding:10px 12px;">${bars}</div>`;
+  }
+  document.getElementById("dashAlertWrap").innerHTML = alertHtml;
+
+  // Curve points
+  let played = rows.filter(r => r.cumC !== null);
+  if (ui.curveRange === "month") played = played.filter(r => r.month === tdMonth);
+  else if (ui.curveRange === "30") played = played.slice(-30);
+  else if (ui.curveRange === "7") played = played.slice(-7);
+  document.getElementById("dashCurveBox").innerHTML = buildLineChartSVG(played);
+
+  // Streak tag
+  const stTag = document.getElementById("dashStreakTag");
+  if (!s.playedCnt) stTag.textContent = "等待录入";
+  else if (s.lastStreakType === "win") stTag.textContent = `当前连盈 ${s.lastStreakLen} 期`;
+  else if (s.lastStreakType === "loss") stTag.textContent = `当前连亏 ${s.lastStreakLen} 期`;
+  else stTag.textContent = "上期和局打平";
+
+  const wrNoTie = fmtPct(s.winCnt, s.winCnt + s.lossCnt);
+  document.getElementById("dashStatsGrid").innerHTML = `
+    <div class="stat-box"><div class="k">盈 / 亏 / 和 期数</div><div class="v"><span class="c-win">${s.winCnt}</span> / <span class="c-loss">${s.lossCnt}</span> / <span class="c-tie">${s.tieCnt}</span></div><div class="s">剔和胜率 ${wrNoTie}</div></div>
+    <div class="stat-box"><div class="k">最大连盈 / 连亏</div><div class="v"><span class="c-win">${s.maxWinRun}</span> / <span class="c-loss">${s.maxLossRun}</span></div><div class="s">按有记录期次顺算</div></div>
+    <div class="stat-box"><div class="k">单期最大盈利</div><div class="v c-win">${fmtMoney(s.maxWinC, true)}</div><div class="s">${s.maxWinNo?`第 ${s.maxWinNo} 期`:"暂无"}</div></div>
+    <div class="stat-box"><div class="k">单期最大亏损</div><div class="v c-loss">${fmtMoney(s.maxLossC, true)}</div><div class="s">${s.maxLossNo?`第 ${s.maxLossNo} 期`:"暂无"}</div></div>
+    <div class="stat-box"><div class="k">期均投注</div><div class="v">${fmtMoney(s.avgStakeC)}</div><div class="s">总投 ÷ ${s.playedCnt} 期</div></div>
+    <div class="stat-box"><div class="k">期均净盈亏</div><div class="v ${pnlCls(s.avgPnlC)}">${fmtMoney(s.avgPnlC, true)}</div><div class="s">累计 ÷ ${s.playedCnt} 期</div></div>
+  `;
+
+  const nxt = findDefaultDrawNum(rows);
+  document.getElementById("dashUnloggedHint").textContent = `下次推荐：第 ${nxt} 期`;
+}
+
+/* =========================================================
+   9. TAB 2: FULL 1–365 DRAW LEDGER
+   ========================================================= */
+function renderListChips() {
+  const statusDefs = [
+    ["all","全部365"],["played","已记"],["empty","未记"],["win","盈利"],["loss","亏损"],["tie","和局"],["skip","休市"]
+  ];
+  document.getElementById("listStatusChips").innerHTML = statusDefs.map(([k, lbl]) =>
+    `<button class="chip ${ui.listStatus===k?'on':''}" onclick="ui.listStatus='${k}';renderDrawList()">${lbl}</button>`
+  ).join("") + `<button class="chip" onclick="jumpTodayDraw()">跳到今日</button><button class="chip" onclick="jumpNextEmpty()">下一未记</button>`;
+
+  const mBtns = [`<button class="chip ${ui.listMonth===0?'soft-on':''}" onclick="ui.listMonth=0;renderDrawList()">全年</button>`];
+  for (let m = 1; m <= 12; m++) {
+    mBtns.push(`<button class="chip ${ui.listMonth===m?'soft-on':''}" onclick="ui.listMonth=${m};renderDrawList()">${m}月</button>`);
+  }
+  document.getElementById("listMonthChips").innerHTML = mBtns.join("");
+}
+
+function renderDrawList() {
+  renderListChips();
+  const { rows } = getAllDrawsComputed();
+  const q = (document.getElementById("listSearch").value || "").trim().toLowerCase();
+  const td = todayStr();
+
+  const filtered = rows.filter(r => {
+    if (ui.listMonth > 0 && r.month !== ui.listMonth) return false;
+    if (ui.listStatus === "played" && !(r.status==="win"||r.status==="loss"||r.status==="tie")) return false;
+    if (ui.listStatus === "empty" && r.status !== "empty") return false;
+    if (ui.listStatus === "win" && r.status !== "win") return false;
+    if (ui.listStatus === "loss" && r.status !== "loss") return false;
+    if (ui.listStatus === "tie" && r.status !== "tie") return false;
+    if (ui.listStatus === "skip" && r.status !== "skip") return false;
+    if (q) {
+      const hay = `${r.n} 第${r.n}期 ${r.date} ${r.tag} ${r.ball} ${r.note}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  let fStakeC = 0, fPnlC = 0, fCnt = 0;
+  filtered.forEach(r => { if (r.status==="win"||r.status==="loss"||r.status==="tie") { fStakeC += r.stakeC; fPnlC += r.pnlC; fCnt++; } });
+  document.getElementById("listSummaryBar").innerHTML =
+    `<span>筛选共 <b>${filtered.length}</b> 期（已记 ${fCnt} 期）</span>` +
+    `<span class="tabular">投 ${fmtMoney(fStakeC)} · 盈亏 <b class="${pnlCls(fPnlC)}">${fmtMoney(fPnlC, true)}</b></span>`;
+
+  const wrap = document.getElementById("drawListWrap");
+  if (!filtered.length) {
+    wrap.innerHTML = `<div class="chart-empty">当前筛选条件下没有期次</div>`; return;
+  }
+
+  wrap.innerHTML = filtered.map(r => {
+    const isTd = r.date === td;
+    const statusCls = r.status==="win"?"is-win":r.status==="loss"?"is-loss":r.status==="tie"?"is-tie":r.status==="skip"?"is-skip":"";
+    let ballHtml = "";
+    if (r.ball) {
+      const m = r.ball.match(/\d+/g);
+      if (m) {
+        const sp = parseInt(m[m.length - 1], 10);
+        if (sp >= 1 && sp <= 49) {
+          ballHtml = `<span class="sp-mini ${ballWave(sp)}">${String(sp).padStart(2,"0")}${ballZodiac(sp, store.settings.year)}</span>`;
+        }
+      }
+    }
+    let midHtml = "", rightHtml = "";
+    if (r.status === "empty") {
+      midHtml = `<div class="dr-line1"><span class="dr-empty">点击记录投注与盈亏</span></div>`;
+      rightHtml = `<div class="dr-empty" style="font-size:12px;">待记 ＋</div>`;
+    } else if (r.status === "skip") {
+      midHtml = `<div class="dr-line1"><span class="tag-pill">休市/跳过</span>${r.note?`<span>${esc(r.note)}</span>`:""}</div>`;
+      rightHtml = `<div class="dr-empty">—</div>`;
+    } else {
+      const stTxt = r.status==="win"?"盈":r.status==="loss"?"亏":"和";
+      const subTag = r.subs && r.subs.length ? `<span class="tag-pill">${r.subs.length}笔</span>` : "";
+      midHtml = `
+        <div class="dr-line1">
+          <span class="tag-pill ${r.status}">${stTxt}</span>
+          ${r.tag ? `<span class="tag-pill">${esc(r.tag)}</span>` : ""}
+          ${subTag}${ballHtml}
+        </div>
+        <div class="dr-line2">投 ${fmtMoney(r.stakeC)} · 回 ${fmtMoney(r.payoutC)}${r.note?" · "+esc(r.note):""}</div>`;
+      rightHtml = `
+        <div class="dr-pnl ${pnlCls(r.pnlC)}">${fmtMoney(r.pnlC, true)}</div>
+        <div class="dr-cum">累计 ${fmtMoneyShort(r.cumC)}</div>`;
+    }
+    return `<button class="draw-row ${statusCls} ${isTd?'is-today':''}" id="draw-row-${r.n}" onclick="openDrawEditor(${r.n})">
+      <div class="dr-no">
+        <b>第${String(r.n).padStart(3,"0")}期</b>
+        <small>${shortDate(r.date)} ${WEEKDAYS[r.dow]}${isTd?'<span class="today-dot">今</span>':''}</small>
+      </div>
+      <div class="dr-mid">${midHtml}</div>
+      <div class="dr-right">${rightHtml}</div>
+    </button>`;
+  }).join("");
+}
+
+function jumpToDrawInput() {
+  const n = parseInt(document.getElementById("jumpDrawIn").value, 10);
+  if (!n || n < 1 || n > TOTAL_DRAWS) { showToast("请输入 1–365 之间的期号"); return; }
+  openDrawEditor(n);
+}
+function jumpTodayDraw() {
+  const { rows } = getAllDrawsComputed();
+  const td = todayStr();
+  const hit = rows.find(r => r.date === td);
+  if (!hit) { showToast(`今日 ${td} 不在当前账本期次范围内`); return; }
+  ui.listMonth = hit.month; ui.listStatus = "all"; renderDrawList();
+  setTimeout(() => { const el = document.getElementById("draw-row-" + hit.n); if (el) el.scrollIntoView({ behavior:"smooth", block:"center" }); }, 60);
+}
+function jumpNextEmpty() {
+  const { rows } = getAllDrawsComputed();
+  const hit = rows.find(r => r.status === "empty");
+  if (!hit) { showToast("365 期已全部记录完成！"); return; }
+  openDrawEditor(hit.n);
+}
+
+/* =========================================================
+   10. DRAW EDITOR BOTTOM SHEET (Single + Multi-sub-bet!)
+   ========================================================= */
+let ed = { n: 1, mode: "payout", useSubs: false, subs: [], tag: "特码", status: "played" };
+
+function openQuickLog() {
+  const { rows } = getAllDrawsComputed();
+  openDrawEditor(findDefaultDrawNum(rows));
+}
+
+function openDrawEditor(n) {
+  n = Math.max(1, Math.min(TOTAL_DRAWS, n));
+  const e = store.entries[String(n)] || null;
+  const date = getDrawDate(n);
+  const dt = parseDateLocal(date);
+  ed.n = n;
+  ed.mode = "payout"; // payout | pnl
+  ed.useSubs = !!(e && Array.isArray(e.subs) && e.subs.length > 0);
+  ed.subs = ed.useSubs ? e.subs.map(x => ({ tag: x.tag || "特码", stake: centsToNumStr(x.stakeC), payout: centsToNumStr(x.payoutC) })) : [];
+  ed.tag = e ? (e.tag || "特码") : "特码";
+  ed.status = e && e.status === "skip" ? "skip" : "played";
+
+  const initStake = e ? centsToNumStr(e.stakeC) : (store.settings.defaultStake ? String(store.settings.defaultStake) : "");
+  const initPayout = e ? centsToNumStr(e.payoutC) : "";
+  const initBall = e ? (e.ball || "") : "";
+  const initNote = e ? (e.note || "") : "";
+
+  openModal(
+    `第 ${String(n).padStart(3,"0")} 期 · 记账`,
+    `${date} ${dt?WEEKDAYS[dt.getDay()]:""}${e?"（已有记录）":"（新记录）"}`,
+    `
+      <div style="display:flex;gap:5px;">
+        <button class="btn-std sm" ${n<=1?"disabled":""} onclick="openDrawEditor(${n-1})">← 上期</button>
+        ${e ? `<button class="btn-std sm danger" onclick="deleteDrawEntry(${n})">删</button>` : ""}
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button class="btn-std sm primary" onclick="saveDrawEditor(false)">保存</button>
+        ${n<TOTAL_DRAWS ? `<button class="btn-std sm gold" onclick="saveDrawEditor(true)">保存&下期→</button>` : ""}
+      </div>
+    `
+  );
+
+  renderDrawEditorBody(initStake, initPayout, initBall, initNote, date);
+}
+
+function renderDrawEditorBody(stakeVal, payoutVal, ballVal, noteVal, dateVal) {
+  const odds = store.settings.defaultOdds || 47;
+  document.getElementById("modalBody").innerHTML = `
+    <div class="preview-strip">
+      <div><span class="lbl">本期净盈亏预览</span><div id="edStatusTag" style="font-size:11px;color:var(--text-muted);margin-top:2px;"></div></div>
+      <div class="val" id="edPnlPreview">¥0</div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:6px;flex-wrap:wrap;">
+      <div class="seg-ctrl">
+        <button class="seg-btn ${!ed.useSubs && ed.status!=='skip'?'on':''}" onclick="switchEdMode('single')">单笔快录</button>
+        <button class="seg-btn ${ed.useSubs && ed.status!=='skip'?'on':''}" onclick="switchEdMode('subs')">多笔明细</button>
+        <button class="seg-btn ${ed.status==='skip'?'on':''}" onclick="switchEdMode('skip')">休市/跳过</button>
+      </div>
+      <button class="q-chip ${ed.mode==='pnl'?'on':''} ${ed.useSubs||ed.status==='skip'?'hidden':''}" id="edInputTypeBtn" onclick="toggleEdInputType()">
+        ${ed.mode==='payout'?"切换:直填盈亏":"切换:填回款额"}
+      </button>
+    </div>
+
+    <div id="edSingleWrap" class="${ed.useSubs||ed.status==='skip'?'hidden':''}">
+      <div class="field-row2">
+        <div class="field">
+          <label>投注金额（元）</label>
+          <input type="number" id="edStake" inputmode="decimal" step="any" placeholder="0" value="${esc(stakeVal)}" oninput="updateEdPreview()">
+        </div>
+        <div class="field">
+          <label id="edSecondLbl">${ed.mode==='payout'?"派彩/回款总额（元）":"净盈亏（亏输负数）"}</label>
+          <input type="number" id="edSecond" inputmode="decimal" step="any" placeholder="0" value="${esc(ed.mode==='payout'?payoutVal:'')}" oninput="updateEdPreview()">
+        </div>
+      </div>
+      <div class="quick-chips" style="margin-bottom:10px;">
+        <button class="q-chip" onclick="bumpEdStake(100)">+100</button>
+        <button class="q-chip" onclick="bumpEdStake(500)">+500</button>
+        <button class="q-chip" onclick="bumpEdStake(1000)">+1000</button>
+        <button class="q-chip" onclick="document.getElementById('edStake').value='';updateEdPreview()">清零</button>
+        <button class="q-chip loss-btn" onclick="quickEdOutcome('loss')">未中(全亏)</button>
+        <button class="q-chip tie-btn" onclick="quickEdOutcome('tie')">和局(返本)</button>
+        <button class="q-chip win-btn" onclick="quickEdOdds(${odds})">按${odds}倍算</button>
+      </div>
+      <div class="field">
+        <label>玩法标签</label>
+        <div class="quick-chips" id="edTagChips">
+          ${PLAY_TAGS.map(t => `<button class="q-chip ${ed.tag===t?'on':''}" onclick="ed.tag='${t}';syncEdTagChips()">${t}</button>`).join("")}
+        </div>
+      </div>
+    </div>
+
+    <div id="edSubsWrap" class="${ed.useSubs && ed.status!=='skip'?'':'hidden'}">
+      <div style="font-size:11px;color:var(--text-sub);margin-bottom:6px;">每行一笔（玩法 / 投注 / 回款），系统自动合计本期总投入与净盈亏：</div>
+      <div id="edSubRows"></div>
+      <button class="btn-std sm" style="width:100%;margin-bottom:10px;" onclick="addEdSubRow()">＋添加一笔玩法明细</button>
+    </div>
+
+    <div id="edSkipWrap" class="${ed.status==='skip'?'':'hidden'}">
+      <div class="notice info">本期将标记为「休市 / 跳过」，不计入总投注、胜率及连盈连亏统计。</div>
+    </div>
+
+    <div class="field-row2">
+      <div class="field">
+        <label>期号日期</label>
+        <input type="date" id="edDate" value="${esc(dateVal)}">
+      </div>
+      <div class="field">
+        <label>开奖特码/号（选填）</label>
+        <input type="text" id="edBall" placeholder="如 09 或 03 12 + 09" value="${esc(ballVal)}" oninput="updateEdBallPreview()">
+        <div id="edBallHint" style="font-size:10.5px;color:var(--text-sub);margin-top:3px;min-height:14px;"></div>
+      </div>
+    </div>
+    <div class="field" style="margin-bottom:2px;">
+      <label>备注（选填）</label>
+      <input type="text" id="edNote" placeholder="记录思路、心得或倍率" value="${esc(noteVal)}">
+    </div>
+  `;
+  if (ed.useSubs) renderEdSubRows();
+  updateEdBallPreview();
+  updateEdPreview();
+}
+
+function switchEdMode(m) {
+  const curStake = document.getElementById("edStake").value;
+  const curSec = document.getElementById("edSecond").value;
+  if (m === "skip") { ed.status = "skip"; ed.useSubs = false; }
+  else if (m === "subs") {
+    ed.status = "played"; ed.useSubs = true;
+    if (!ed.subs.length) {
+      const sc = Math.max(0, toCents(curStake));
+      const convPay = curSec.trim() === "" ? "" : (ed.mode === "pnl" ? centsToNumStr(Math.max(0, sc + toCents(curSec))) : curSec);
+      ed.subs.push({ tag: ed.tag || "特码", stake: curStake || "", payout: convPay });
+    }
+  } else { ed.status = "played"; ed.useSubs = false; }
+  document.getElementById("edSingleWrap").classList.toggle("hidden", ed.useSubs || ed.status === "skip");
+  document.getElementById("edSubsWrap").classList.toggle("hidden", !ed.useSubs || ed.status === "skip");
+  document.getElementById("edSkipWrap").classList.toggle("hidden", ed.status !== "skip");
+  document.getElementById("edInputTypeBtn").classList.toggle("hidden", ed.useSubs || ed.status === "skip");
+  document.querySelectorAll("#modalBody .seg-ctrl .seg-btn").forEach((b, i) => {
+    b.classList.toggle("on", (i===0 && !ed.useSubs && ed.status!=="skip") || (i===1 && ed.useSubs && ed.status!=="skip") || (i===2 && ed.status==="skip"));
+  });
+  if (ed.useSubs) renderEdSubRows();
+  updateEdPreview();
+}
+
+function toggleEdInputType() {
+  const stakeC = toCents(document.getElementById("edStake").value);
+  const secC = toCents(document.getElementById("edSecond").value);
+  if (ed.mode === "payout") {
+    ed.mode = "pnl";
+    document.getElementById("edSecondLbl").textContent = "净盈亏（亏输负数）";
+    document.getElementById("edInputTypeBtn").textContent = "切换:填回款额";
+    document.getElementById("edSecond").value = document.getElementById("edSecond").value === "" ? "" : centsToNumStr(secC - stakeC);
+  } else {
+    ed.mode = "payout";
+    document.getElementById("edSecondLbl").textContent = "派彩/回款总额（元）";
+    document.getElementById("edInputTypeBtn").textContent = "切换:直填盈亏";
+    document.getElementById("edSecond").value = document.getElementById("edSecond").value === "" ? "" : centsToNumStr(stakeC + secC);
+  }
+  document.getElementById("edInputTypeBtn").classList.toggle("on", ed.mode === "pnl");
+  updateEdPreview();
+}
+function bumpEdStake(amt) {
+  const el = document.getElementById("edStake");
+  el.value = centsToNumStr(toCents(el.value) + amt * 100);
+  updateEdPreview();
+}
+function quickEdOutcome(type) {
+  const stakeC = toCents(document.getElementById("edStake").value);
+  if (ed.mode === "payout") {
+    document.getElementById("edSecond").value = type === "loss" ? "0" : centsToNumStr(stakeC);
+  } else {
+    document.getElementById("edSecond").value = type === "loss" ? centsToNumStr(-stakeC) : "0";
+  }
+  updateEdPreview();
+}
+function quickEdOdds(odds) {
+  const stakeC = toCents(document.getElementById("edStake").value);
+  if (stakeC <= 0) { showToast("请先输入投注金额"); return; }
+  const payC = Math.round(stakeC * odds);
+  document.getElementById("edSecond").value = ed.mode === "payout" ? centsToNumStr(payC) : centsToNumStr(payC - stakeC);
+  updateEdPreview();
+}
+function syncEdTagChips() {
+  document.querySelectorAll("#edTagChips .q-chip").forEach(b => b.classList.toggle("on", b.textContent === ed.tag));
+}
+function renderEdSubRows() {
+  document.getElementById("edSubRows").innerHTML = ed.subs.map((s, i) => `
+    <div class="sub-row">
+      <select onchange="ed.subs[${i}].tag=this.value">
+        ${PLAY_TAGS.map(t => `<option ${s.tag===t?"selected":""}>${t}</option>`).join("")}
+      </select>
+      <input type="number" inputmode="decimal" step="any" placeholder="投注" value="${esc(s.stake)}" oninput="ed.subs[${i}].stake=this.value;updateEdPreview()">
+      <input type="number" inputmode="decimal" step="any" placeholder="回款" value="${esc(s.payout)}" oninput="ed.subs[${i}].payout=this.value;updateEdPreview()">
+      <button class="btn-std sm" style="color:var(--danger);" onclick="ed.subs.splice(${i},1);renderEdSubRows();updateEdPreview()">×</button>
+    </div>
+  `).join("");
+}
+function addEdSubRow() { ed.subs.push({ tag: "特码", stake: "", payout: "" }); renderEdSubRows(); }
+
+function readEdTotals() {
+  if (ed.status === "skip") return { status: "skip", stakeC: 0, payoutC: 0, pnlC: 0, subs: [] };
+  if (ed.useSubs) {
+    let sc = 0, pc = 0; const clean = [];
+    ed.subs.forEach(s => {
+      const st = Math.max(0, toCents(s.stake));
+      const py = Math.max(0, toCents(s.payout));
+      if (st > 0 || py > 0) { sc += st; pc += py; clean.push({ tag: s.tag || "特码", stakeC: st, payoutC: py }); }
+    });
+    return { status: "played", stakeC: sc, payoutC: pc, pnlC: pc - sc, subs: clean };
+  }
+  const sc = Math.max(0, toCents(document.getElementById("edStake").value));
+  const raw2 = document.getElementById("edSecond").value.trim();
+  let pc = 0;
+  if (ed.mode === "payout") pc = raw2 === "" ? 0 : Math.max(0, toCents(raw2));
+  else pc = sc + toCents(raw2);
+  return { status: "played", stakeC: sc, payoutC: pc, pnlC: pc - sc, subs: [] };
+}
+
+function updateEdBallPreview() {
+  const inp = document.getElementById("edBall"), hint = document.getElementById("edBallHint");
+  if (!inp || !hint) return;
+  const nums = (inp.value.match(/\d+/g) || []).map(x => parseInt(x, 10)).filter(x => x >= 1 && x <= 49);
+  if (!nums.length) { hint.innerHTML = ""; return; }
+  const sp = nums[nums.length - 1];
+  const wv = ballWave(sp), wn = wv === "r" ? "红波" : wv === "b" ? "蓝波" : "绿波";
+  hint.innerHTML = `识别特码 <span class="sp-mini ${wv}">${String(sp).padStart(2,"0")}${ballZodiac(sp, store.settings.year)}</span> · ${wn}`;
+}
+function updateEdPreview() {
+  const t = readEdTotals();
+  const pv = document.getElementById("edPnlPreview");
+  const st = document.getElementById("edStatusTag");
+  if (!pv) return;
+  if (t.status === "skip") { pv.textContent = "休市跳过"; pv.className = "val c-tie"; st.textContent = "不计入投注与胜率"; return; }
+  pv.textContent = fmtMoney(t.pnlC, true);
+  pv.className = "val " + pnlCls(t.pnlC);
+  const tag = t.pnlC > 0 ? "盈利" : t.pnlC < 0 ? "亏损" : "和局打平";
+  st.textContent = `总投 ${fmtMoney(t.stakeC)} · 总回 ${fmtMoney(t.payoutC)} · ${tag}`;
+}
+
+function saveDrawEditor(goNext) {
+  const n = ed.n;
+  const t = readEdTotals();
+  if (t.status !== "skip" && t.stakeC === 0 && t.payoutC === 0) {
+    showToast("请输入投注金额（或切换为休市/跳过）"); return;
+  }
+  if (t.status === "played" && ed.useSubs && !t.subs.length) {
+    showToast("请至少填写一笔有效明细"); return;
+  }
+  const defDate = addDaysStr(store.settings.startDate, n - 1);
+  const pickedDate = document.getElementById("edDate").value;
+  const entry = {
+    status: t.status,
+    stakeC: t.stakeC,
+    payoutC: t.payoutC,
+    tag: ed.useSubs ? (t.subs[0]?.tag || "多笔") : ed.tag,
+    ball: (document.getElementById("edBall").value || "").trim(),
+    note: (document.getElementById("edNote").value || "").trim(),
+    subs: t.subs
+  };
+  if (pickedDate && pickedDate !== defDate) entry.date = pickedDate;
+  store.entries[String(n)] = entry;
+  saveStore();
+  renderCurrentTab();
+  if (goNext && n < TOTAL_DRAWS) {
+    showToast(`第 ${n} 期已保存 → 进入第 ${n+1} 期`);
+    openDrawEditor(n + 1);
+  } else {
+    closeModal();
+    showToast(`第 ${n} 期已保存（${t.status==="skip"?"休市":fmtMoney(t.pnlC,true)}）`);
+  }
+}
+
+function deleteDrawEntry(n) {
+  delete store.entries[String(n)];
+  saveStore(); closeModal(); renderCurrentTab();
+  showToast(`已清除第 ${n} 期记录`);
+}
+
+/* =========================================================
+   11. TAB 3: WEEKLY SUMMARY
+   ========================================================= */
+function setWeekMode(m) {
+  store.settings.weekMode = m; saveStore(); applyAppearance(); renderWeeks();
+}
+function setWeekOnlyActive(onlyActive) {
+  ui.weekOnlyActive = !!onlyActive;
+  document.getElementById("wkOnlyActiveBtn").classList.toggle("on", ui.weekOnlyActive);
+  document.getElementById("wkAllBtn").classList.toggle("on", !ui.weekOnlyActive);
+  renderWeeks();
+}
+function toggleWeekExpand(key) {
+  if (ui.expandedWeeks.has(key)) ui.expandedWeeks.delete(key); else ui.expandedWeeks.add(key);
+  const el = document.getElementById("wk-card-" + key);
+  if (el) el.classList.toggle("open", ui.expandedWeeks.has(key));
+}
+function focusWeekCard(key) {
+  ui.expandedWeeks.add(key);
+  const el = document.getElementById("wk-card-" + key);
+  if (el) { el.classList.add("open"); el.scrollIntoView({ behavior:"smooth", block:"center" }); }
+}
+
+function renderWeeks() {
+  const { rows } = getAllDrawsComputed();
+  const weeks = groupByWeeks(rows, store.settings.weekMode);
+  const active = weeks.filter(w => w.played > 0);
+  const winW = active.filter(w => w.pnlC > 0).length;
+  const lossW = active.filter(w => w.pnlC < 0).length;
+  const tieW = active.filter(w => w.pnlC === 0).length;
+  let bestW = null, worstW = null;
+  active.forEach(w => {
+    if (!bestW || w.pnlC > bestW.pnlC) bestW = w;
+    if (!worstW || w.pnlC < worstW.pnlC) worstW = w;
+  });
+
+  document.getElementById("weekOverviewStrip").innerHTML = `
+    <div class="stat-box"><div class="k">有记录周数</div><div class="v">${active.length} / ${weeks.length}</div><div class="s">盈 ${winW} · 亏 ${lossW} · 平 ${tieW}</div></div>
+    <div class="stat-box"><div class="k">周胜率</div><div class="v">${fmtPct(winW, active.length)}</div><div class="s">${store.settings.weekMode==="block7"?"每7期一周":"自然周一至日"}</div></div>
+    <div class="stat-box"><div class="k">最赚一周</div><div class="v c-win">${bestW?fmtMoney(bestW.pnlC,true):"—"}</div><div class="s">${bestW?bestW.title:"暂无"}</div></div>
+    <div class="stat-box"><div class="k">最亏一周</div><div class="v c-loss">${worstW?fmtMoney(worstW.pnlC,true):"—"}</div><div class="s">${worstW?worstW.title:"暂无"}</div></div>
+  `;
+
+  document.getElementById("weekBarChart").innerHTML = buildBarChartSVG(
+    active.map(w => ({ key: w.key, label: `W${w.idx}`, val: w.pnlC })),
+    "focusWeekCard"
+  );
+
+  const display = ui.weekOnlyActive ? active : weeks;
+  const wrap = document.getElementById("weekListWrap");
+  if (!display.length) {
+    wrap.innerHTML = `<div class="chart-empty">暂无已记账周记录，先录入几期或切到「显示全部周」查看。</div>`; return;
+  }
+  wrap.innerHTML = display.map(w => {
+    const roi = w.stakeC > 0 ? ((w.pnlC / w.stakeC) * 100).toFixed(1) + "%" : "0.0%";
+    const open = ui.expandedWeeks.has(w.key);
+    const drawRows = w.rows.map(r => `
+      <div class="mini-draw-row" onclick="openDrawEditor(${r.n})">
+        <span><b>第${r.n}期</b> <small style="color:var(--text-sub);">${shortDate(r.date)} ${WEEKDAYS[r.dow]}</small>${r.tag?` <span class="tag-pill">${esc(r.tag)}</span>`:""}</span>
+        ${r.status==="empty"?`<span class="dr-empty">未记 ＋</span>`:r.status==="skip"?`<span class="dr-empty">休市</span>`:
+          `<span class="tabular"><small style="color:var(--text-muted);">投${fmtMoneyShort(r.stakeC)}</small> <b class="${pnlCls(r.pnlC)}">${fmtMoney(r.pnlC,true)}</b></span>`}
+      </div>`).join("");
+    return `
+    <div class="sum-card ${open?'open':''}" id="wk-card-${esc(w.key)}">
+      <button class="sum-head" onclick="toggleWeekExpand('${esc(w.key)}')">
+        <div class="sum-l"><b>${w.title}</b><small>${w.rangeLabel}</small></div>
+        <div class="sum-r">
+          <div class="pnl ${pnlCls(w.pnlC)}">${fmtMoney(w.pnlC, true)}</div>
+          <small>投 ${fmtMoney(w.stakeC)} · ROI ${roi}</small>
+        </div>
+      </button>
+      <div class="sum-meta-strip">
+        <div><span>已记</span><b>${w.played} 期</b></div>
+        <div><span>盈/亏/和</span><b><span class="c-win">${w.win}</span>/<span class="c-loss">${w.loss}</span>/${w.tie}</b></div>
+        <div><span>胜率</span><b>${fmtPct(w.win, w.played)}</b></div>
+        <div><span>总回款</span><b>${fmtMoneyShort(w.payoutC)}</b></div>
+      </div>
+      <div class="sum-body">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:6px;">
+          <button class="btn-std sm" onclick="copyWeekText('${esc(w.key)}')">复制本周总结</button>
+        </div>
+        ${drawRows}
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function buildWeekSummaryText(w) {
+  const roi = w.stakeC > 0 ? ((w.pnlC / w.stakeC) * 100).toFixed(1) + "%" : "0.0%";
+  const lines = [
+    `【${store.settings.year}年 澳门六合彩 · ${w.title}总结】`,
+    `范围：${w.rangeLabel}`,
+    `已记：${w.played} 期（盈${w.win} / 亏${w.loss} / 和${w.tie}，胜率 ${fmtPct(w.win, w.played)}）`,
+    `总投注：${fmtMoney(w.stakeC)}｜总回款：${fmtMoney(w.payoutC)}`,
+    `净盈亏：${fmtMoney(w.pnlC, true)}（ROI ${roi}）`
+  ];
+  w.rows.filter(r => r.status!=="empty" && r.status!=="skip").forEach(r => {
+    lines.push(`- 第${r.n}期(${shortDate(r.date)})：投${fmtMoney(r.stakeC)} 回${fmtMoney(r.payoutC)} 盈亏${fmtMoney(r.pnlC,true)}${r.tag?" ["+r.tag+"]":""}`);
+  });
+  return lines.join("\n");
+}
+function copyWeekText(key) {
+  const { rows } = getAllDrawsComputed();
+  const w = groupByWeeks(rows, store.settings.weekMode).find(x => x.key === key);
+  if (w) copyText(buildWeekSummaryText(w), `已复制 ${w.title} 总结`);
+}
+function copyCurrentWeekSummary() {
+  const { rows } = getAllDrawsComputed();
+  const weeks = groupByWeeks(rows, store.settings.weekMode);
+  const td = todayStr();
+  const w = weeks.find(x => x.rows.some(r => r.date === td)) || weeks.filter(x => x.played > 0).slice(-1)[0];
+  if (!w) { showToast("暂无可复制周数据"); return; }
+  copyText(buildWeekSummaryText(w), `已复制 ${w.title} 总结`);
+}
+
+/* =========================================================
+   12. TAB 4: MONTHLY SUMMARY & HEATMAP CALENDAR
+   ========================================================= */
+function toggleMonthExpand(m) {
+  if (ui.expandedMonths.has(m)) ui.expandedMonths.delete(m); else ui.expandedMonths.add(m);
+  const el = document.getElementById("mo-card-" + m);
+  if (el) el.classList.toggle("open", ui.expandedMonths.has(m));
+}
+function focusMonthCard(mStr) {
+  const m = Number(mStr);
+  ui.expandedMonths.add(m);
+  const el = document.getElementById("mo-card-" + m);
+  if (el) { el.classList.add("open"); el.scrollIntoView({ behavior:"smooth", block:"center" }); }
+}
+
+function renderMonths() {
+  const { rows } = getAllDrawsComputed();
+  const months = groupByMonths(rows);
+
+  document.getElementById("monthBarChart").innerHTML = buildBarChartSVG(
+    months.map(m => ({ key: String(m.month), label: m.title, val: m.pnlC })),
+    "focusMonthCard"
+  );
+
+  document.getElementById("monthCompTable").innerHTML = `
+    <thead><tr><th>月份</th><th>期数</th><th>总投注</th><th>净盈亏</th><th>ROI</th><th>胜率</th><th>累计</th></tr></thead>
+    <tbody>
+      ${months.map(m => `<tr class="clickable" onclick="focusMonthCard('${m.month}')">
+        <td><b>${m.title}</b></td><td>${m.played}</td>
+        <td>${fmtMoneyShort(m.stakeC)}</td>
+        <td class="${pnlCls(m.pnlC)}"><b>${fmtMoneyShort(m.pnlC)}</b></td>
+        <td>${m.stakeC?((m.pnlC/m.stakeC)*100).toFixed(0)+"%":"-"}</td>
+        <td>${m.played?fmtPct(m.win,m.played):"-"}</td>
+        <td class="${pnlCls(m.cumEndC)}">${fmtMoneyShort(m.cumEndC)}</td>
+      </tr>`).join("")}
+    </tbody>`;
+
+  const slC = toCents(store.settings.monthStopLoss || 0);
+  const glC = toCents(store.settings.monthGoal || 0);
+
+  document.getElementById("monthCardsWrap").innerHTML = months.map(m => {
+    const open = ui.expandedMonths.has(m.month);
+    const roi = m.stakeC > 0 ? ((m.pnlC / m.stakeC) * 100).toFixed(1) + "%" : "0.0%";
+
+    // Build month heatmap calendar (Mon–Sun), supporting cross-year custom start dates
+    const calYear = m.rows.length ? Number(m.rows[0].date.slice(0, 4)) : store.settings.year;
+    const crossYear = calYear !== store.settings.year;
+    const firstDt = new Date(calYear, m.month - 1, 1);
+    const daysInMonth = new Date(calYear, m.month, 0).getDate();
+    const leadBlanks = firstDt.getDay() === 0 ? 6 : firstDt.getDay() - 1;
+    const byDate = {};
+    m.rows.forEach(r => { if (!byDate[r.date]) byDate[r.date] = r; });
+    const maxAbsDay = Math.max(10000, ...m.rows.map(r => Math.abs(r.pnlC)));
+
+    const cells = [];
+    for (let i = 0; i < leadBlanks; i++) cells.push(`<div class="cal-cell blank"></div>`);
+    for (let d = 1; d <= daysInMonth; d++) {
+      const ds = `${calYear}-${String(m.month).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+      const r = byDate[ds];
+      if (!r) { cells.push(`<div class="cal-cell blank"><span class="d" style="opacity:.4;">${d}</span></div>`); continue; }
+      let cls = "", pTxt = "";
+      if (r.status === "win") { cls = Math.abs(r.pnlC) > maxAbsDay * 0.45 ? "win2" : "win1"; pTxt = fmtMoneyShort(r.pnlC); }
+      else if (r.status === "loss") { cls = Math.abs(r.pnlC) > maxAbsDay * 0.45 ? "loss2" : "loss1"; pTxt = fmtMoneyShort(r.pnlC); }
+      else if (r.status === "tie") { cls = "tie"; pTxt = "和"; }
+      cells.push(`<button class="cal-cell ${cls}" onclick="openDrawEditor(${r.n})"><span class="d">${d}</span>${pTxt?`<span class="p">${pTxt}</span>`:""}</button>`);
+    }
+
+    // Play-tag breakdown
+    const tagEntries = Object.entries(m.byTag).sort((a,b) => b[1].pnlC - a[1].pnlC);
+    const tagHtml = tagEntries.length ? `<div style="margin-top:8px;font-size:11.5px;">
+      <b>本月玩法盈亏：</b>
+      ${tagEntries.map(([k, v]) => `<span class="tag-pill" style="margin:2px;">${esc(k)} <b class="${pnlCls(v.pnlC)}">${fmtMoney(v.pnlC,true)}</b>(${v.cnt})</span>`).join("")}
+    </div>` : "";
+
+    let budgetNote = "";
+    if (m.played > 0 && slC > 0 && -m.pnlC >= slC) {
+      budgetNote = `<div class="notice warn" style="margin:6px 0 0;padding:5px 8px;">本月亏损已触及所设止损上限（${fmtMoney(slC)}）。</div>`;
+    } else if (m.played > 0 && glC > 0 && m.pnlC >= glC) {
+      budgetNote = `<div class="notice info" style="margin:6px 0 0;padding:5px 8px;">本月已达成盈利目标（${fmtMoney(glC)}）。</div>`;
+    }
+
+    return `
+    <div class="sum-card ${open?'open':''}" id="mo-card-${m.month}">
+      <button class="sum-head" onclick="toggleMonthExpand(${m.month})">
+        <div class="sum-l"><b>${calYear}年 ${m.title}${crossYear?" <small style='color:var(--gold);display:inline;'>(跨年)</small>":""}</b><small>已记 ${m.played} 期 · 盈 ${m.win} / 亏 ${m.loss} / 和 ${m.tie}</small></div>
+        <div class="sum-r">
+          <div class="pnl ${pnlCls(m.pnlC)}">${fmtMoney(m.pnlC, true)}</div>
+          <small>投 ${fmtMoney(m.stakeC)} · ROI ${roi}</small>
+        </div>
+      </button>
+      <div class="sum-meta-strip">
+        <div><span>胜率</span><b>${m.played?fmtPct(m.win,m.played):"-"}</b></div>
+        <div><span>总回款</span><b>${fmtMoneyShort(m.payoutC)}</b></div>
+        <div><span>单期最赚</span><b class="c-win">${m.maxWinC?fmtMoneyShort(m.maxWinC):"-"}</b></div>
+        <div><span>单期最亏</span><b class="c-loss">${m.maxLossC?fmtMoneyShort(m.maxLossC):"-"}</b></div>
+      </div>
+      <div class="sum-body">
+        <div class="cal-hdr"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+        <div class="cal-grid">${cells.join("")}</div>
+        ${tagHtml}${budgetNote}
+        <div class="btn-row" style="justify-content:flex-end;margin-top:9px;">
+          <button class="btn-std sm" onclick="copyMonthText(${m.month})">复制本月总结</button>
+          <button class="btn-std sm gold" onclick="exportExcelCSV(${m.month})">导出本月CSV</button>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function buildMonthSummaryText(m) {
+  const roi = m.stakeC > 0 ? ((m.pnlC / m.stakeC) * 100).toFixed(1) + "%" : "0.0%";
+  const lines = [
+    `【${store.settings.year}年${m.title} · 澳门六合彩月度总结】`,
+    `已记：${m.played} 期（盈${m.win} / 亏${m.loss} / 和${m.tie}，胜率 ${fmtPct(m.win, m.played)}）`,
+    `总投注：${fmtMoney(m.stakeC)}｜总回款：${fmtMoney(m.payoutC)}`,
+    `净盈亏：${fmtMoney(m.pnlC, true)}（ROI ${roi}）｜单期最赚 ${fmtMoney(m.maxWinC,true)}｜单期最亏 ${fmtMoney(m.maxLossC,true)}`
+  ];
+  Object.entries(m.byTag).sort((a,b)=>b[1].pnlC-a[1].pnlC).forEach(([k,v]) => {
+    lines.push(`- 玩法[${k}]：${v.cnt}笔，投${fmtMoney(v.stakeC)}，盈亏${fmtMoney(v.pnlC,true)}`);
+  });
+  return lines.join("\n");
+}
+function copyMonthText(month) {
+  const { rows } = getAllDrawsComputed();
+  const m = groupByMonths(rows)[month - 1];
+  if (m) copyText(buildMonthSummaryText(m), `已复制 ${m.title} 总结`);
+}
+function copyCurrentMonthSummary() {
+  const tdM = (parseDateLocal(todayStr()) || new Date(2027, 0, 1)).getMonth() + 1;
+  copyMonthText(tdM);
+}
+
+/* =========================================================
+   13. TAB 5: ANALYTICS, BACKUP, BULK IMPORT, DEMO & SELF-TEST
+   ========================================================= */
+function renderAnalytics() {
+  const { rows } = getAllDrawsComputed();
+  const tagMap = {};
+  const wdArr = Array.from({length: 7}, (_, i) => ({ dow: i, cnt: 0, win: 0, stakeC: 0, pnlC: 0 }));
+
+  rows.forEach(r => {
+    if (r.status !== "win" && r.status !== "loss" && r.status !== "tie") return;
+    wdArr[r.dow].cnt++; wdArr[r.dow].stakeC += r.stakeC; wdArr[r.dow].pnlC += r.pnlC;
+    if (r.status === "win") wdArr[r.dow].win++;
+
+    if (r.subs && r.subs.length) {
+      r.subs.forEach(s => {
+        const k = s.tag || "未分类";
+        if (!tagMap[k]) tagMap[k] = { cnt: 0, win: 0, stakeC: 0, pnlC: 0 };
+        tagMap[k].cnt++; tagMap[k].stakeC += s.stakeC;
+        const p = s.payoutC - s.stakeC; tagMap[k].pnlC += p;
+        if (p > 0) tagMap[k].win++;
+      });
+    } else {
+      const k = r.tag || "未分类";
+      if (!tagMap[k]) tagMap[k] = { cnt: 0, win: 0, stakeC: 0, pnlC: 0 };
+      tagMap[k].cnt++; tagMap[k].stakeC += r.stakeC; tagMap[k].pnlC += r.pnlC;
+      if (r.pnlC > 0) tagMap[k].win++;
+    }
+  });
+
+  const tags = Object.entries(tagMap).sort((a,b) => b[1].pnlC - a[1].pnlC);
+  const tagWrap = document.getElementById("tagRankWrap");
+  if (!tags.length) tagWrap.innerHTML = `<div class="chart-empty">暂无记账记录</div>`;
+  else {
+    const maxAbs = Math.max(100, ...tags.map(x => Math.abs(x[1].pnlC)));
+    tagWrap.innerHTML = tags.map(([k, v]) => {
+      const pct = Math.min(100, (Math.abs(v.pnlC) / maxAbs) * 100);
+      const col = v.pnlC > 0 ? "var(--win)" : v.pnlC < 0 ? "var(--loss)" : "var(--tie)";
+      const roi = v.stakeC ? ((v.pnlC / v.stakeC) * 100).toFixed(1) + "%" : "0%";
+      return `<div class="rank-row">
+        <div class="rank-top">
+          <span>${esc(k)} <small style="color:var(--text-muted);font-weight:500;">${v.cnt}笔 · 胜${fmtPct(v.win,v.cnt)}</small></span>
+          <span class="tabular ${pnlCls(v.pnlC)}">${fmtMoney(v.pnlC,true)} <small style="color:var(--text-muted);">(${roi})</small></span>
+        </div>
+        <div class="rank-bar"><div class="rank-fill" style="width:${pct}%;background:${col};"></div></div>
+      </div>`;
+    }).join("");
+  }
+
+  const order = [1,2,3,4,5,6,0]; // Mon..Sun
+  document.getElementById("weekdayTable").innerHTML = `
+    <thead><tr><th>星期</th><th>期数</th><th>胜率</th><th>总投注</th><th>净盈亏</th></tr></thead>
+    <tbody>${order.map(d => {
+      const x = wdArr[d];
+      return `<tr><td>${WEEKDAYS[d]}</td><td>${x.cnt}</td><td>${x.cnt?fmtPct(x.win,x.cnt):"-"}</td><td>${fmtMoney(x.stakeC)}</td><td class="${pnlCls(x.pnlC)}"><b>${fmtMoney(x.pnlC,true)}</b></td></tr>`;
+    }).join("")}</tbody>`;
+}
+
+// Bulk Import Modal
+function openBulkImportModal() {
+  openModal("批量补录 / 粘贴导入", "每行一期，支持空格/逗号/制表符分隔", `
+    <button class="btn-std sm" onclick="closeModal()">取消</button>
+    <button class="btn-std sm primary" onclick="confirmBulkImport()">立即导入</button>
+  `);
+  document.getElementById("modalBody").innerHTML = `
+    <div class="notice info">
+      格式：<code>期号 投注额 回款额 [玩法] [特码] [备注]</code><br>
+      示例：<br>
+      <code>1 500 0 特码 09</code>（第1期投500未中亏500）<br>
+      <code>2 300 470 生肖</code>（第2期投300回470赚170）<br>
+      <code>3 200 200 波色</code> 或 <code>3 200 和 波色</code>（和局打平）
+    </div>
+    <textarea id="bulkTa" style="width:100%;min-height:150px;padding:8px;" placeholder="在这里粘贴多行记录..."></textarea>
+  `;
+}
+function confirmBulkImport() {
+  const lines = (document.getElementById("bulkTa").value || "").split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+  let ok = 0, skip = 0;
+  lines.forEach(line => {
+    const parts = line.split(/[\s,，\t;；]+/).filter(Boolean);
+    if (parts.length < 3) { skip++; return; }
+    const n = parseInt(parts[0].replace(/[^\d]/g, ""), 10);
+    if (!n || n < 1 || n > TOTAL_DRAWS) { skip++; return; }
+    const stakeC = Math.max(0, toCents(parts[1]));
+    const rawP = parts[2];
+    const payoutC = (rawP==="和"||rawP==="平"||rawP==="打平") ? stakeC : (rawP==="未中"||rawP==="亏"||rawP==="挂"||rawP.toLowerCase()==="x") ? 0 : Math.max(0, toCents(rawP));
+    store.entries[String(n)] = {
+      status: "played", stakeC, payoutC,
+      tag: parts[3] || "特码",
+      ball: parts[4] || "",
+      note: parts.slice(5).join(" "),
+      subs: []
+    };
+    ok++;
+  });
+  saveStore(); closeModal(); renderCurrentTab();
+  showToast(`成功导入 ${ok} 期${skip?`，跳过格式异常 ${skip} 行`:""}`);
+}
+
+// Excel CSV Export (UTF-8 BOM + Detail + Week Summary + Month Summary)
+function csvEsc(v) {
+  const s = String(v === undefined || v === null ? "" : v);
+  return (s.includes(",") || s.includes('"') || s.includes("\n") || s.includes("\r")) ? '"' + s.split('"').join('""') + '"' : s;
+}
+function exportExcelCSV(monthFilter = "all") {
+  const { rows } = getAllDrawsComputed();
+  const target = monthFilter === "all" ? rows : rows.filter(r => r.month === monthFilter);
+  const out = [];
+  out.push(["期号","日期","星期","状态","玩法","投注金额","回款金额","净盈亏","累计盈亏","开奖号","备注","多笔明细"].map(csvEsc).join(","));
+  target.forEach(r => {
+    const stName = r.status==="win"?"盈利":r.status==="loss"?"亏损":r.status==="tie"?"和局":r.status==="skip"?"休市":"未记";
+    out.push([
+      `第${r.n}期`, r.date, WEEKDAYS[r.dow], stName, r.tag,
+      r.status==="empty"||r.status==="skip"?"":centsToNumStr(r.stakeC),
+      r.status==="empty"||r.status==="skip"?"":centsToNumStr(r.payoutC),
+      r.status==="empty"||r.status==="skip"?"":centsToNumStr(r.pnlC),
+      r.cumC===null?"":centsToNumStr(r.cumC),
+      r.ball, r.note,
+      (r.subs && r.subs.length) ? r.subs.map(s=>`${s.tag}:投${centsToNumStr(s.stakeC)}回${centsToNumStr(s.payoutC)}`).join(" | ") : ""
+    ].map(csvEsc).join(","));
+  });
+
+  if (monthFilter === "all") {
+    out.push("");
+    out.push(["【月度汇总】","记录期数","盈利期","亏损期","和局期","总投注","总回款","净盈亏","期末累计"].map(csvEsc).join(","));
+    groupByMonths(rows).forEach(m => {
+      out.push([m.title, m.played, m.win, m.loss, m.tie, centsToNumStr(m.stakeC), centsToNumStr(m.payoutC), centsToNumStr(m.pnlC), centsToNumStr(m.cumEndC)].map(csvEsc).join(","));
+    });
+    out.push("");
+    out.push(["【周汇总】","范围","记录期数","盈利期","亏损期","和局期","总投注","总回款","净盈亏"].map(csvEsc).join(","));
+    groupByWeeks(rows, store.settings.weekMode).filter(w => w.played > 0).forEach(w => {
+      out.push([w.title, w.rangeLabel, w.played, w.win, w.loss, w.tie, centsToNumStr(w.stakeC), centsToNumStr(w.payoutC), centsToNumStr(w.pnlC)].map(csvEsc).join(","));
+    });
+  }
+  const csv = "\uFEFF" + out.join("\r\n");
+  const fn = monthFilter === "all" ? `澳门六合彩_${store.settings.year}_1-365期账本.csv` : `澳门六合彩_${store.settings.year}_${monthFilter}月账本.csv`;
+  downloadBlob(csv, fn, "text/csv;charset=utf-8");
+  showToast(`已导出 ${fn}`);
+}
+
+function exportBackupJSON() {
+  downloadBlob(JSON.stringify(store, null, 2), `macau_ledger_backup_${todayStr()}.json`, "application/json");
+  showToast("已导出 JSON 备份文件");
+}
+function copyBackupJSON() { copyText(JSON.stringify(store), "已复制备份文本，请粘贴到备忘录保存"); }
+function openRestoreModal() {
+  openModal("粘贴恢复备份", "将覆盖当前账本与设置", `
+    <button class="btn-std sm" onclick="closeModal()">取消</button>
+    <button class="btn-std sm primary" onclick="confirmRestore()">确认恢复</button>
+  `);
+  document.getElementById("modalBody").innerHTML = `<textarea id="restoreTa" style="width:100%;min-height:150px;padding:8px;" placeholder="粘贴 JSON 备份文本..."></textarea>`;
+}
+function confirmRestore() {
+  try {
+    const obj = JSON.parse(document.getElementById("restoreTa").value);
+    if (!obj || typeof obj !== "object" || !obj.entries) throw new Error("格式无效");
+    store.settings = Object.assign({}, DEFAULT_SETTINGS, obj.settings || {});
+    store.entries = obj.entries;
+    saveStore(); applyAppearance(); closeModal(); renderCurrentTab();
+    showToast("备份恢复成功！");
+  } catch (e) { showToast("JSON 格式不正确，恢复失败"); }
+}
+
+// Optional Demo Data (Strictly user-initiated & clearly flagged!)
+function openDemoDataConfirm() {
+  openModal("载入 30 期演示数据", "仅用于提前预览资金曲线、周/月总结效果", `
+    <button class="btn-std sm" onclick="closeModal()">取消</button>
+    <button class="btn-std sm gold" onclick="loadDemoData()">确认填入第1–30期</button>
+  `);
+  document.getElementById("modalBody").innerHTML = `<div class="notice">将向<b>第 1–30 期</b>填入模拟测试账目（覆盖已有第1–30期），每条备注会标注<code>[演示]</code>，看完效果后可在「清空全部记录」一键删除。</div>`;
+}
+function loadDemoData() {
+  // Deterministic realistic test sequence
+  const sample = [
+    [300,0,"特码","09"],[200,0,"生肖","14"],[500,1150,"波色","23"],[200,200,"特码","49"],[300,0,"尾数","07"],
+    [400,920,"生肖","25"],[200,0,"特码","31"],[300,690,"波色","02"],[200,0,"二中二",""],[400,0,"特码","18"],
+    [500,1410,"特码","37"],[200,0,"生肖","05"],[300,0,"尾数","44"],[200,460,"波色","12"],[300,300,"生肖","49"],
+    [400,0,"特码","27"],[300,690,"尾数","16"],[200,0,"三中三",""],[500,1180,"特码","01"],[300,0,"生肖","22"],
+    [200,0,"波色","33"],[400,960,"生肖","13"],[300,0,"特码","41"],[200,0,"特码","08"],[500,0,"波色","19"],
+    [600,1420,"特码","35"],[300,0,"尾数","11"],[200,520,"生肖","29"],[300,0,"二中二",""],[200,470,"特码","46"]
+  ];
+  sample.forEach(([st, py, tag, ball], i) => {
+    store.entries[String(i+1)] = { status: "played", stakeC: st*100, payoutC: py*100, tag, ball, note: "[演示]", subs: [] };
+  });
+  saveStore(); closeModal(); switchTab("dash");
+  showToast("已载入第 1–30 期演示数据");
+}
+
+function openResetAllModal() {
+  openModal("清空全部记录", "此操作不可撤销", `
+    <button class="btn-std sm" onclick="closeModal()">取消</button>
+    <button class="btn-std sm danger" onclick="confirmResetAll()">确认全部清空</button>
+  `);
+  document.getElementById("modalBody").innerHTML = `<div class="notice warn">确认清除第 1–365 期全部记账记录吗？建议先点击「导出 JSON 备份」或「复制备份文本」。</div>`;
+}
+function confirmResetAll() {
+  store.entries = {}; saveStore(); closeModal(); renderCurrentTab();
+  showToast("已清空全部记录");
+}
+
+// Live Self-Test Panel
+function runSelfTestModal() {
+  const { rows, summary: s } = getAllDrawsComputed();
+  const weeks = groupByWeeks(rows, store.settings.weekMode);
+  const months = groupByMonths(rows);
+
+  const dates = new Set(rows.map(r => r.date));
+  const wStake = weeks.reduce((a, w) => a + w.stakeC, 0);
+  const wPnl = weeks.reduce((a, w) => a + w.pnlC, 0);
+  const mStake = months.reduce((a, m) => a + m.stakeC, 0);
+  const mPnl = months.reduce((a, m) => a + m.pnlC, 0);
+  const mPlayed = months.reduce((a, m) => a + m.played, 0);
+  const wPlayed = weeks.reduce((a, w) => a + w.played, 0);
+
+  const checks = [
+    ["期次完整性 (1–365期)", rows.length === 365],
+    ["期次日期唯一无重复 (含自定义日期)", dates.size === 365],
+    ["周汇总投注 = 年度总投注 (精确到分)", wStake === s.totalStakeC],
+    ["周汇总盈亏 = 年度总盈亏 (精确到分)", wPnl === s.totalPnlC],
+    ["月汇总投注 = 年度总投注 (精确到分)", mStake === s.totalStakeC],
+    ["月汇总盈亏 = 年度总盈亏 (精确到分)", mPnl === s.totalPnlC],
+    ["周/月期数 = 年度已记期数", wPlayed === s.playedCnt && mPlayed === s.playedCnt],
+    ["盈+亏+和 = 已记期数", (s.winCnt + s.lossCnt + s.tieCnt) === s.playedCnt],
+    ["期末累计 = 总回款 - 总投注", s.totalPnlC === (s.totalPayoutC - s.totalStakeC)],
+    ["本地存储 localStorage 可用", ui.storageOk]
+  ];
+  const pass = checks.filter(x => x[1]).length;
+  openModal(`账本公式自检（${pass}/${checks.length} 通过）`, "实时核算 365 期、周汇总、月汇总零误差", `<button class="btn-std sm primary" onclick="closeModal()">完成</button>`);
+  document.getElementById("modalBody").innerHTML = checks.map(([lbl, ok]) =>
+    `<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--border);font-size:12.5px;">
+      <span>${lbl}</span><b style="color:${ok?'var(--primary)':'var(--danger)'};">${ok?'✅ 通过':'⚠️ 异常'}</b>
+    </div>`
+  ).join("");
+}
+
+/* =========================================================
+   14. SELF EXPORT & ICON GENERATOR
+   ========================================================= */
+function downloadBlob(content, filename, mime) {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click();
+  setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 260);
+}
+function getFullSelfHTML() {
+  const clone = document.documentElement.cloneNode(true);
+  const m = clone.querySelector("#modalMask"); if (m) m.classList.remove("open");
+  const t = clone.querySelector("#toast"); if (t) { t.classList.remove("show"); t.textContent = ""; }
+  return "<!DOCTYPE html>\n" + clone.outerHTML;
+}
+function downloadSelfHTML() { downloadBlob(getFullSelfHTML(), "macau_ledger_2027.html", "text/html;charset=utf-8"); showToast("已开始下载单文件 HTML"); }
+function copySelfHTML() { copyText(getFullSelfHTML(), "已复制完整单文件 HTML 源码"); }
+function downloadIconPNG() {
+  const cv = document.createElement("canvas"); cv.width = 512; cv.height = 512;
+  const ctx = cv.getContext("2d");
+  const grad = ctx.createRadialGradient(256, 195, 36, 256, 256, 360);
+  grad.addColorStop(0, "#1c8a6a"); grad.addColorStop(1, "#0b3d32");
+  ctx.fillStyle = grad; ctx.fillRect(0, 0, 512, 512);
+  ctx.strokeStyle = "#eec666"; ctx.lineWidth = 10; ctx.beginPath();
+  if (ctx.roundRect) ctx.roundRect(24, 24, 464, 464, 84); else ctx.rect(24, 24, 464, 464);
+  ctx.stroke();
+  ctx.fillStyle = "#eec666"; ctx.beginPath(); ctx.arc(256, 222, 136, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = "#18624c"; ctx.beginPath(); ctx.arc(256, 222, 122, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = "#feecb2"; ctx.font = "bold 150px 'PingFang SC','Hiragino Sans GB',sans-serif";
+  ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("账", 256, 228);
+  ctx.fillStyle = "#eec666"; ctx.font = "bold 56px 'PingFang SC',sans-serif"; ctx.fillText("365记账", 256, 405);
+  cv.toBlob(blob => {
+    if (!blob) { showToast("当前环境不支持导出 PNG"); return; }
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a"); a.href = url; a.download = "ledger365_icon_512.png";
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 260);
+    showToast("已导出 512×512 图标 PNG");
+  }, "image/png");
+}
+
+/* =========================================================
+   15. NAVIGATION, MODAL, COPY & TOAST
+   ========================================================= */
+function switchTab(t) {
+  ui.tab = t;
+  document.querySelectorAll(".tab-panel").forEach(el => el.classList.toggle("active", el.id === "tab-" + t));
+  document.querySelectorAll(".nav-btn").forEach(el => el.classList.toggle("active", el.dataset.tab === t));
+  renderCurrentTab();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+function renderCurrentTab() {
+  if (ui.tab === "dash") renderDash();
+  else if (ui.tab === "list") renderDrawList();
+  else if (ui.tab === "week") renderWeeks();
+  else if (ui.tab === "month") renderMonths();
+  else if (ui.tab === "settings") renderAnalytics();
+}
+function openModal(title, sub, footHtml) {
+  document.getElementById("modalTitle").textContent = title;
+  document.getElementById("modalSub").textContent = sub || "";
+  document.getElementById("modalFoot").innerHTML = footHtml || "";
+  document.getElementById("modalMask").classList.add("open");
+}
+function closeModal() { document.getElementById("modalMask").classList.remove("open"); }
+function copyText(txt, msg = "已复制") {
+  if (!txt) { showToast("无可复制内容"); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => fallbackCopy(txt, msg));
+  } else fallbackCopy(txt, msg);
+}
+function fallbackCopy(txt, msg) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = txt; ta.style.position = "fixed"; ta.style.left = "-9999px";
+    ta.setAttribute("readonly", ""); document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, txt.length);
+    const ok = document.execCommand("copy");
+    document.body.removeChild(ta);
+    showToast(ok ? msg : "复制失败，请长按手动复制");
+  } catch (e) { showToast("复制受限，请手动选择复制"); }
+}
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 2000);
+}
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+/* =========================================================
+   16. BOOT
+   ========================================================= */
+(function init() {
+  loadStore();
+  applyAppearance();
+  renderDash();
+})();
+</script>
+</body>
+</html>
